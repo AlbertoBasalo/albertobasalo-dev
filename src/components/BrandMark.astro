@@ -1,0 +1,18 @@
+---
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
+
+const darkMark = readFileSync(
+  resolve("brand/assets/a-mark-dark.svg"),
+  "utf8",
+);
+const lightMark = readFileSync(
+  resolve("brand/assets/a-mark-light.svg"),
+  "utf8",
+);
+---
+
+<span class="ab-mark">
+  <span class="ab-mark-dark" set:html={darkMark} />
+  <span class="ab-mark-light" set:html={lightMark} />
+</span>

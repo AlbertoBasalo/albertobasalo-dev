@@ -6,36 +6,32 @@ interface Props {
 
 const { title, description } = Astro.props;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
-const logo = "/logo_2.png";
-const fontAPI = "https://fonts.googleapis.com";
-const fontFamilies =
-  "family=Roboto:wght@300;400;500;600;700&family=Audiowide&family=JetBrains+Mono:wght@400;500;700";
-const fonts = `${fontAPI}/css2?${fontFamilies}&display=swap`;
 const motto = "AI code quality.";
 const twitterHandle = "@AlbertoBasalo";
 const siteName = "Alberto Basalo";
 const image = `https://albertobasalo.dev/site-og-image.png?${new Date().toISOString().split("T")[0]}`;
 ---
 
+
 <head>
   <script is:inline>
     (() => {
       const stored = localStorage.getItem("theme");
-      const theme = stored === "light" || stored === "dark" ? stored : "dark";
+      const theme =
+        stored === "light" || stored === "dark"
+          ? stored
+          : window.matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light";
       document.documentElement.setAttribute("data-theme", theme);
     })();
   </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" type="image/png" href={logo} />
-  <link rel="apple-touch-icon" href={logo} />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/favicon.svg" />
   <link rel="manifest" href="/manifest.json" />
   <meta name="generator" content={Astro.generator} />
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href={fontAPI} />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href={fonts} />
 
   <!-- Main Meta Tags -->
   <title>{title}</title>

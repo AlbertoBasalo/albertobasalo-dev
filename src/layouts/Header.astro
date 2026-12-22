@@ -1,4 +1,6 @@
 ---
+import BrandMark from "@components/BrandMark.astro";
+
 type NavItem = {
   href: string;
   text: string;
@@ -23,27 +25,69 @@ const navItems: NavItem[] = [
   <nav>
     <ul>
       <li>
-        <strong><a href="/" class="logo color">Alberto Basalo</a></strong>
+        <a href="/" class="ab-brand-lockup">
+          <BrandMark />
+          <span class="ab-brand">Alberto Basalo</span>
+        </a>
       </li>
     </ul>
     <ul>
-      {
-        navItems.map((item) => (
-          <li>
-            <a
-              href={item.href}
-              {...(item.external && { target: "_blank", rel: "noopener" })}
-            >
-              {item.text}
-            </a>
-          </li>
-        ))
-      }
+      {navItems.map((item) => (
+        <li>
+          <a
+            href={item.href}
+            {...(item.external && { target: "_blank", rel: "noopener" })}
+          >
+            {item.text}
+          </a>
+        </li>
+      ))}
       <li>
-        <span id="theme-toggle" aria-label="Toggle theme">
-          <span class="light">☼</span>
-          <span class="dark">☽</span>
-        </span>
+        <button
+          id="theme-toggle"
+          class="ab-theme-toggle"
+          type="button"
+          aria-label="Cambiar tema"
+        >
+          <span class="light" aria-hidden="true">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2"></path>
+              <path d="M12 20v2"></path>
+              <path d="m4.93 4.93 1.41 1.41"></path>
+              <path d="m17.66 17.66 1.41 1.41"></path>
+              <path d="M2 12h2"></path>
+              <path d="M20 12h2"></path>
+              <path d="m6.34 17.66-1.41 1.41"></path>
+              <path d="m19.07 4.93-1.41 1.41"></path>
+            </svg>
+          </span>
+          <span class="dark" aria-hidden="true">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </span>
+        </button>
       </li>
     </ul>
   </nav>
@@ -51,19 +95,39 @@ const navItems: NavItem[] = [
 
 <style>
   header {
-    border-bottom: 1px solid var(--pico-primary);
+    border-bottom: 1px solid var(--ab-border);
     margin-bottom: 1rem;
   }
 
-  #theme-toggle {
-    cursor: pointer;
-    font-size: 1.2rem;
-    color: var(--pico-primary);
-    transition: opacity 0.2s ease;
+  header nav {
+    flex-wrap: wrap;
+    row-gap: 0.5rem;
   }
 
-  #theme-toggle:hover {
-    opacity: 0.7;
+  .ab-brand {
+    white-space: nowrap;
+  }
+
+  .ab-brand-lockup {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--ab-text);
+    text-decoration: none;
+  }
+
+  .ab-brand-lockup:hover {
+    color: var(--ab-text);
+  }
+
+  #theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    padding: 0;
+    cursor: pointer;
   }
 </style>
 

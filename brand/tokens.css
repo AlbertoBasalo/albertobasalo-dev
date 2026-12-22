@@ -1,0 +1,230 @@
+/* Identidad visual 2027 · Atlántico Eléctrico · importar después de @sveti/blades */
+
+@import "./fonts/fonts.css";
+
+:root {
+  --ab-font-brand: "Audiowide", system-ui, sans-serif;
+  --ab-font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ab-font-code: "Fira Code", ui-monospace, "Cascadia Code", monospace;
+  --ab-radius-sm: 6px;
+  --ab-radius: 10px;
+  --ab-radius-lg: 16px;
+  --ab-on-primary: #FFFFFF;
+  --ab-bg: #F8FAFC;
+  --ab-surface: #EDF2F7;
+  --ab-text: #0F172A;
+  --ab-muted: #475569;
+  --ab-border: #CBD5E1;
+  --ab-primary: #2563EB;
+  --ab-accent: #047E58;
+  --ab-warning: #B05109;
+  --ab-error: #DC2626;
+  --ab-primary-hover-fill: color-mix(in srgb, var(--ab-primary) 12%, transparent);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ab-bg: #070D19;
+    --ab-surface: #0F172A;
+    --ab-text: #E2E8F0;
+    --ab-muted: #94A3B8;
+    --ab-border: #1E293B;
+    --ab-primary: #60A5FA;
+    --ab-accent: #34D399;
+    --ab-warning: #FBBF24;
+    --ab-error: #F87171;
+    --ab-on-primary: #070D19;
+    color-scheme: dark;
+  }
+}
+
+[data-theme="light"] {
+  --ab-bg: #F8FAFC;
+  --ab-surface: #EDF2F7;
+  --ab-text: #0F172A;
+  --ab-muted: #475569;
+  --ab-border: #CBD5E1;
+  --ab-primary: #2563EB;
+  --ab-accent: #047E58;
+  --ab-warning: #B05109;
+  --ab-error: #DC2626;
+  --ab-on-primary: #FFFFFF;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --ab-bg: #070D19;
+  --ab-surface: #0F172A;
+  --ab-text: #E2E8F0;
+  --ab-muted: #94A3B8;
+  --ab-border: #1E293B;
+  --ab-primary: #60A5FA;
+  --ab-accent: #34D399;
+  --ab-warning: #FBBF24;
+  --ab-error: #F87171;
+  --ab-on-primary: #070D19;
+  color-scheme: dark;
+}
+
+/* Mapeo a Blades (--pico-*) */
+:root,
+[data-theme="light"],
+[data-theme="dark"] {
+  --pico-font-family: var(--ab-font-body);
+  --pico-font-family-sans-serif: var(--ab-font-body);
+  --pico-font-family-monospace: var(--ab-font-code);
+  --pico-border-radius: var(--ab-radius);
+  --pico-background-color: var(--ab-bg);
+  --pico-color: var(--ab-text);
+  --pico-muted-color: var(--ab-muted);
+  --pico-muted-border-color: var(--ab-border);
+  --pico-card-background-color: var(--ab-surface);
+  --pico-card-sectioning-background-color: var(--ab-surface);
+  --pico-code-background-color: var(--ab-surface);
+  --pico-code-color: var(--ab-text);
+  --pico-h1-color: var(--ab-text);
+  --pico-h2-color: var(--ab-text);
+  --pico-h3-color: var(--ab-text);
+  --pico-button-font-weight: 400;
+  --pico-primary: var(--ab-primary);
+  --pico-primary-background: transparent;
+  --pico-primary-border: var(--ab-primary);
+  --pico-primary-underline: var(--ab-primary);
+  --pico-primary-hover: var(--ab-primary);
+  --pico-primary-hover-background: var(--ab-primary-hover-fill);
+  --pico-primary-hover-border: var(--ab-primary);
+  --pico-primary-focus: color-mix(in srgb, var(--ab-primary) 35%, transparent);
+  --pico-primary-inverse: var(--ab-primary);
+  --pico-mark-background-color: color-mix(in srgb, var(--ab-accent) 25%, transparent);
+  --pico-mark-color: var(--ab-text);
+  --pico-del-color: var(--ab-error);
+  --pico-ins-color: var(--ab-accent);
+  --pico-form-element-invalid-border-color: var(--ab-error);
+  --pico-form-element-valid-border-color: var(--ab-accent);
+}
+
+h1,
+h2,
+.ab-brand,
+.ab-claim {
+  font-family: var(--ab-font-brand);
+  font-weight: 400;
+}
+
+h1 {
+  font-size: clamp(2.15rem, 1.7rem + 1.8vw, 2.75rem);
+  line-height: 1.15;
+}
+
+h2 {
+  line-height: 1.2;
+}
+
+h3,
+h4 {
+  font-family: var(--ab-font-body);
+  font-weight: 600;
+}
+
+code,
+kbd,
+pre,
+samp {
+  font-family: var(--ab-font-code);
+  font-feature-settings: "calt" 1, "liga" 1;
+}
+
+button,
+[type="submit"],
+[type="button"],
+[type="reset"],
+a[role="button"],
+[role="button"],
+.ab-theme-toggle {
+  font-family: var(--ab-font-brand);
+  font-weight: 400;
+  background: transparent;
+  background-color: transparent;
+  color: var(--ab-primary);
+  border: 1px solid var(--ab-primary);
+  box-shadow: none;
+}
+
+button:hover,
+[type="submit"]:hover,
+[type="button"]:hover,
+[type="reset"]:hover,
+a[role="button"]:hover,
+[role="button"]:hover,
+.ab-theme-toggle:hover,
+button:active,
+[type="submit"]:active,
+[type="button"]:active,
+[role="button"]:active {
+  background: var(--ab-primary-hover-fill);
+  background-color: var(--ab-primary-hover-fill);
+  color: var(--ab-primary);
+  border-color: var(--ab-primary);
+}
+
+.ab-theme-toggle {
+  background: transparent;
+  background-color: transparent;
+}
+
+.ab-accent,
+.ab-cursor,
+.blink-cursor {
+  color: var(--ab-accent);
+}
+
+/* Texto BlinkCursor y SVG inlined. Un <img src="*.svg"> no hereda esta animación. */
+.ab-cursor,
+.blink-cursor {
+  font-family: var(--ab-font-code);
+  animation: ab-cursor-blink 1.6s step-end infinite;
+}
+
+svg .ab-cursor {
+  font-family: inherit;
+}
+
+.ab-warning {
+  color: var(--ab-warning);
+}
+
+.ab-error {
+  color: var(--ab-error);
+}
+
+@keyframes ab-cursor-blink {
+
+  0%,
+  49% {
+    opacity: 1;
+  }
+
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .ab-cursor,
+  .blink-cursor {
+    animation: none;
+    opacity: 1;
+  }
+}
+
+@media print {
+
+  .ab-cursor,
+  .blink-cursor {
+    animation: none;
+    opacity: 1;
+  }
+}

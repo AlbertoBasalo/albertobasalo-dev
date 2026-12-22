@@ -1,8 +1,8 @@
 ---
-import "@picocss/pico";
-import "@styles/colors.css";
-import "@styles/custom.css";
+import "@sveti/blades";
+import "../../brand/tokens.css";
 import "@styles/global.css";
+import "@styles/custom.css";
 
 // import CookieConsent from "./CookieConsent.astro";
 import Footer from "./Footer.astro";
@@ -17,8 +17,9 @@ export type LayoutProps = {
 const { layout } = Astro.props as { layout: LayoutProps };
 ---
 
+
 <!doctype html>
-<html lang="es" data-theme="dark">
+<html lang="es">
   <Head title={layout.title} description={layout.description} />
   <body>
     <Header />

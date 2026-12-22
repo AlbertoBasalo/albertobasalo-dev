@@ -1,21 +1,16 @@
 {
 	"name": "Alberto Basalo",
-	"short_name": "Alberto Basalo",
-	"description": "Consultoría y formación para programadores profesionales",
+	"short_name": "A_",
+	"description": "Consultoría y formación para crear software profesional con IA",
 	"start_url": "/",
 	"display": "standalone",
-	"background_color": "#007700",
-	"theme_color": "#00ff00",
+	"background_color": "#070D19",
+	"theme_color": "#2563EB",
 	"icons": [
 		{
-			"src": "./logo_2.png",
-			"sizes": "192x192",
-			"type": "image/png"
-		},
-		{
-			"src": "./logo_2.png",
-			"sizes": "512x512",
-			"type": "image/png"
+			"src": "./favicon.svg",
+			"sizes": "any",
+			"type": "image/svg+xml"
 		}
 	]
 }

@@ -3,6 +3,8 @@
 
 Astro project for [Alberto Basalo](https://albertobasalo.dev)
 
+Identidad visual 2027 copiada desde [AlbertoBasalo/albertobasalo](https://github.com/AlbertoBasalo/albertobasalo). Los cambios de marca se hacen solo en ese repositorio.
+
 [Repository](https://github.com/AlbertoBasalo/albertobasalo-dev)
 
 ---
