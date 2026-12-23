@@ -1,8 +1,15 @@
 ---
+import customHref from "@styles/custom.css?url";
+import globalHref from "@styles/global.css?url";
+import bladesHref from "@sveti/blades?url";
+
 interface Props {
   title: string;
   description: string;
 }
+
+const brandTokensHref =
+  "https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/tokens.css";
 
 const { title, description } = Astro.props;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
@@ -11,7 +18,6 @@ const twitterHandle = "@AlbertoBasalo";
 const siteName = "Alberto Basalo";
 const image = `https://albertobasalo.dev/site-og-image.png?${new Date().toISOString().split("T")[0]}`;
 ---
-
 
 <head>
   <script is:inline>
@@ -28,8 +34,15 @@ const image = `https://albertobasalo.dev/site-og-image.png?${new Date().toISOStr
   </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="apple-touch-icon" href="/favicon.svg" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/favicon.svg"
+  />
+  <link
+    rel="apple-touch-icon"
+    href="https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/a-mark-dark.svg"
+  />
   <link rel="manifest" href="/manifest.json" />
   <meta name="generator" content={Astro.generator} />
 
@@ -51,4 +64,8 @@ const image = `https://albertobasalo.dev/site-og-image.png?${new Date().toISOStr
   <meta name="twitter:title" content={title + " | " + motto} />
   <meta name="twitter:description" content={description} />
   <meta name="twitter:image" content={image} />
+  <link rel="stylesheet" href={bladesHref} />
+  <link rel="stylesheet" href={brandTokensHref} />
+  <link rel="stylesheet" href={globalHref} />
+  <link rel="stylesheet" href={customHref} />
 </head>

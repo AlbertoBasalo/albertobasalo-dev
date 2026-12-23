@@ -1,15 +1,17 @@
 ---
-import { readFileSync } from "node:fs";
-import { resolve } from "node:path";
+const brandAssets =
+  "https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets";
 
-const darkMark = readFileSync(
-  resolve("brand/assets/a-mark-dark.svg"),
-  "utf8",
-);
-const lightMark = readFileSync(
-  resolve("brand/assets/a-mark-light.svg"),
-  "utf8",
-);
+async function loadMark(file: string) {
+  const response = await fetch(`${brandAssets}/${file}`);
+  if (!response.ok) {
+    throw new Error(`No se pudo cargar ${file} desde la marca publicada`);
+  }
+  return response.text();
+}
+
+const darkMark = await loadMark("a-mark-dark.svg");
+const lightMark = await loadMark("a-mark-light.svg");
 ---
 
 <span class="ab-mark">
