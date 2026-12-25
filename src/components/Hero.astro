@@ -44,4 +44,18 @@ const { title, subtitle, cta } = hero;
     margin-left: 0;
     padding-left: 0;
   }
+
+  #hero :global(.blink-cursor) {
+    color: var(--ab-accent);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    #hero :global(.blink-cursor) {
+      animation: cursor-blink 1s step-end infinite;
+    }
+  }
+
+  @keyframes cursor-blink {
+    50% { opacity: 0; }
+  }
 </style>
