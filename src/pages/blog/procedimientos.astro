@@ -1,0 +1,45 @@
+---
+import Hero from "@components/Hero.astro";
+import BlogList from "@components/BlogList.astro";
+import Layout, { type LayoutProps } from "@layouts/Layout.astro";
+
+const layout: LayoutProps = {
+  title: "Procedimientos IA para desarrolladores",
+  description:
+    "Indicaciones, reglas y plantillas para que tu colega de IA te ayude a codificar. code smarter, not harder.",
+};
+
+const hero = {
+  title: "Procedimientos",
+  subtitle: "Indicaciones, reglas y plantillas para programar mejor con IA.",
+  cta: {
+    link: "",
+    text: "code smarter, not harder",
+  },
+};
+---
+
+<Layout layout={layout}>
+  <nav aria-label="breadcrumb">
+    <ul>
+      <li><a href="/">Inicio</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li aria-current="page">Procedimientos</li>
+    </ul>
+  </nav>
+  <Hero hero={hero} />
+  <main>
+    <BlogList category="procedimientos" />
+  </main>
+</Layout>
+
+<style>
+  nav[aria-label="breadcrumb"] ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    padding: 0;
+    margin: 0 0 1rem;
+    list-style: none;
+  }
+</style>

@@ -2,6 +2,16 @@
 
 > Each entry describes a change that affects visitors. A completed goal comes here from [ROADMAP](ROADMAP.md).
 
+## 1.1.0 - 2026-12-30
+
+### Added
+
+- Visitors can read the blog index, category pages, and article pages at albertobasalo.dev/blog.
+
+### Changed
+
+- Earlier article URLs at aicode.academy/blog/es redirect permanently to the corresponding pages without the `/es` segment.
+
 ## 1.0.0 - 2026-12-30
 
 ### Added

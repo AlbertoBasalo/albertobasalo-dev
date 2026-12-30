@@ -22,6 +22,7 @@
 - **[Course catalog](docs/product/features/F0002.courses.feature):** visitors find courses by group and open their details.
 - **[Portfolio](docs/product/features/F0003.portfolio.feature):** visitors see Alberto's experience and training partners.
 - **[Site navigation](docs/product/features/F0004.navigation.feature):** visitors navigate the site, select a theme, and read legal pages.
+- **[Article publication](docs/product/features/F0005.articles.feature):** visitors browse and read blog articles at `/blog/`.
 - **Out of scope:** course enrollment, payment, user accounts, and training delivery. The site gives information and links to the services.
 - **Planned:** see the [ROADMAP](ROADMAP.md). Do not implement plans without approval.
 
@@ -30,6 +31,8 @@
 - **Course:** published Markdown entry with a unique slug, title, description, and optional metadata.
 - **Course group:** entrance, specialization, or advanced. The code uses `entrada`, `especializaciones`, and `avanzado`.
 - **Course draft:** content outside the published collection. The draft for Ingeniería Inteligente is in `.product/cursos/`.
+- **Article:** published Markdown entry with a unique slug, title, subtitle, description, category, and date. Optional `draft: true` keeps it out of public routes.
+- **Article category:** `herramientas` or `procedimientos`. Category pages live at `/blog/{category}/`.
 - **Service:** training or consulting described on a public page.
 - **Release:** a verified commit promoted from `master` to `production`.
 
@@ -46,8 +49,9 @@
 ### Architecture
 
 - **Routes:** `src/pages/` maps paths to Astro pages. Do not change published paths without an approved redirect plan.
-- **Content:** `src/content.config.ts` defines schemas. `src/content/cursos/` and `src/content/legal/` contain published Markdown.
+- **Content:** `src/content.config.ts` defines schemas. `src/content/cursos/`, `src/content/blog/`, and `src/content/legal/` contain published Markdown.
 - **Courses:** `CursoList.astro` groups courses and sorts them by order. `src/pages/cursos/[slug].astro` renders each course and its structured data.
+- **Articles:** `BlogList.astro` sorts articles by date. `src/pages/blog/[slug].astro` renders each article. Category pages filter by `herramientas` or `procedimientos`.
 - **Layout:** `src/layouts/` defines the common header, footer, theme, and metadata. `src/components/` holds reusable UI.
 - **Brand:** use [DESIGN.md](DESIGN.md) and the [identity source](https://github.com/AlbertoBasalo/albertobasalo). Change the source first when Alberto approves a brand change.
 - **Distribution:** Cloudflare Pages builds from Git with `bun install --frozen-lockfile && bun run build` and serves `dist/`.
