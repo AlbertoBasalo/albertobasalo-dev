@@ -9,31 +9,33 @@ export type HeroProps = {
 };
 const { hero } = Astro.props as { hero: HeroProps };
 const { title, subtitle, cta } = hero;
+const claim = cta && !cta.link ? cta : undefined;
+const action = cta && cta.link ? cta : undefined;
 ---
 
 <section id="hero" class="container">
   <header>
     <h1>{title}</h1>
   </header>
+  {
+    claim && (
+      <p class="ab-claim hero-tagline">
+        <span>
+          {claim.text}
+          <BlinkCursor />
+        </span>
+      </p>
+    )
+  }
   <main>
     <p class="ab-section-lead">{subtitle}</p>
   </main>
   {
-    cta && (
+    action && (
       <footer>
-        {cta.link && (
-          <a role="button" class="outline" href={cta.link} rel="noopener">
-            {cta.text}
-          </a>
-        )}
-        {!cta.link && (
-          <h2 class="ab-claim">
-            <span>
-              {cta.text}
-              <BlinkCursor />
-            </span>
-          </h2>
-        )}
+        <a role="button" class="outline" href={action.link} rel="noopener">
+          {action.text}
+        </a>
       </footer>
     )
   }
@@ -43,6 +45,10 @@ const { title, subtitle, cta } = hero;
   #hero > main {
     margin-left: 0;
     padding-left: 0;
+  }
+
+  #hero .hero-tagline {
+    margin: 0.5rem 0 0;
   }
 
   #hero footer {
