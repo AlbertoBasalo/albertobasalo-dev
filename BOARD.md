@@ -4,7 +4,7 @@
 
 ## NEXT
 
-- `@alberto`: Review nav + hero + llms.txt + CTA icons PR. Do not merge or promote to `production` until preview looks correct.
+- `@alberto`: Review formación + nav (no Udemy CTA) PR. Do not merge or promote to `production` until preview looks correct.
 
 ## BLOCK
 
@@ -18,7 +18,8 @@
 > [!TIP]
 > The last result of each person or agent.
 
-- `@agent`: PR #14 — mega slogan home-only; area headlines; footer/OG motto → Inteligencia aplicada_. Open, not merged.
+- `@agent`: Formación: catalog + cursos a medida near top; removed obsolete topics; removed SDD Udemy nav CTA; inline Udemy CTAs where already referenced. PR open, not merged.
+- `@agent`: PR #14 — mega slogan home-only; area headlines; footer/OG motto → Inteligencia aplicada_.
 - `@agent`: Synced home hero copy with the GitHub profile README: slogan `Inteligencia aplicada_` and tagline `// Consultoría y formación para desarrollar con IA.`
 - `@agent`: Applied color-usage rule (decora en verde, actúa en azul, ámbar solo CTA top) on site styles and identity docs.
 - `@agent`: Phase 3 merged: academy messages on `/formacion` + visual refresh (albertobasalo-dev#6).
