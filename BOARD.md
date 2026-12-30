@@ -18,6 +18,7 @@
 > [!TIP]
 > The last result of each person or agent.
 
+- `@agent`: Synced home hero copy with the GitHub profile README: slogan `Inteligencia aplicada_` and tagline `// Consultoría y formación para desarrollar con IA.` PR open; not merged.
 - `@agent`: Applied color-usage rule (decora en verde, actúa en azul, ámbar solo CTA top) on site styles and identity docs; PRs open, not merged.
 - `@agent`: Replaced slogan with “Inteligencia aplicada” on albertobasalo.dev and the identity repo.
 - `@agent`: Phase 3 merged: academy messages on `/formacion` + visual refresh (albertobasalo-dev#6).
