@@ -32,7 +32,7 @@ article {
 
 .ab-section-lead {
   color: var(--ab-muted);
-  margin: 0;
+  margin: var(--ab-space-sm) 0 0;
 }
 
 .center {
@@ -41,7 +41,8 @@ article {
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 3rem 1rem;
+  gap: var(--ab-space-stack);
+  padding: var(--ab-space-xl) var(--ab-space-md);
 }
 
 .ab-claim {
@@ -52,9 +53,14 @@ article {
 .ab-card {
   position: relative;
   border-top: var(--ab-card-accent-width) solid var(--ab-accent);
+  padding: var(--ab-container-padding);
   transition:
     border-color 0.2s ease-in-out,
     transform 0.2s ease-in-out;
+}
+
+.ab-card > :last-child {
+  margin-bottom: 0;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -69,7 +75,7 @@ article {
   justify-content: center;
   width: 2.5rem;
   height: 2.5rem;
-  margin-bottom: 0.75rem;
+  margin-bottom: var(--ab-space-md);
   border-radius: var(--ab-radius);
   background: color-mix(in srgb, var(--ab-accent) 16%, transparent);
   color: var(--ab-accent);
@@ -89,8 +95,16 @@ article {
 .ab-cta {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
+  justify-content: center;
+  gap: var(--ab-cta-gap);
   vertical-align: middle;
+}
+
+/* Breathing room for outline / button CTAs with icons */
+a.ab-cta[role="button"].outline,
+a.ab-cta.outline[role="button"] {
+  padding: var(--ab-cta-pad-y) var(--ab-cta-pad-x);
+  gap: var(--ab-cta-gap);
 }
 
 /* Single amber top CTA · beat Pico a[role=button] outline styles */
@@ -104,7 +118,8 @@ a.ab-cta.ab-cta-top[role="button"] {
   font-weight: 400;
   letter-spacing: 0.01em;
   border-radius: var(--ab-radius);
-  padding: 0.45rem 0.9rem;
+  padding: var(--ab-cta-pad-y) var(--ab-cta-pad-x);
+  gap: var(--ab-cta-gap);
   line-height: 1.2;
 }
 

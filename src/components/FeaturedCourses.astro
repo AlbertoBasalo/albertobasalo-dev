@@ -55,10 +55,10 @@ const { title, subtitle, courses, catalog } = Astro.props;
 
 <style>
   .ab-featured footer {
-    margin-block-start: 24px;
+    margin-block-start: var(--ab-space-section-inner);
   }
 
   .ab-featured :global(a[role="button"]) {
-    margin-top: 0.75rem;
+    margin-top: var(--ab-space-md);
   }
 </style>

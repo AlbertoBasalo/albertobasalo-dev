@@ -67,10 +67,18 @@ const layout: LayoutProps = {
   nav[aria-label="breadcrumb"] ul {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem 1rem;
+    gap: var(--ab-space-sm) var(--ab-space-md);
     padding: 0;
-    margin: 0 0 1rem;
+    margin: 0 0 var(--ab-space-section-inner);
     list-style: none;
+  }
+
+  .blog-content {
+    margin-block-start: var(--ab-space-section-inner);
+  }
+
+  .blog-content :global(p + p) {
+    margin-block-start: var(--ab-space-stack);
   }
 
   .blog-content :global(a) {
