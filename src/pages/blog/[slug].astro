@@ -1,0 +1,84 @@
+---
+import BlinkCursor from "@components/BlinkCursor.astro";
+import PostMeta from "@components/PostMeta.astro";
+import PrimaryComment from "@components/PrimaryComment.astro";
+import Layout, { type LayoutProps } from "@layouts/Layout.astro";
+import { getCollection, render } from "astro:content";
+
+export async function getStaticPaths() {
+  const posts = await getCollection("blog", ({ data }) => data.draft !== true);
+  return posts.map((post) => ({
+    params: { slug: post.data.slug },
+    props: { entry: post },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+
+const layout: LayoutProps = {
+  title: `${entry.data.title} - ${entry.data.subtitle}`,
+  description: entry.data.description,
+};
+---
+
+<Layout layout={layout}>
+  <nav aria-label="breadcrumb">
+    <ul>
+      <li><a href="/">Inicio</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li aria-current="page">{entry.data.title}</li>
+    </ul>
+  </nav>
+
+  <article class="colored-headers">
+    <header>
+      <h1><PrimaryComment />{entry.data.title}</h1>
+      <h3>{entry.data.subtitle}</h3>
+      <p>
+        <span>{entry.data.description}</span><BlinkCursor />
+      </p>
+      <PostMeta
+        date={entry.data.date ?? ""}
+        category={entry.data.category ?? ""}
+      />
+    </header>
+
+    <main class="blog-content">
+      <Content />
+    </main>
+
+    <footer>
+      <blockquote>
+        <p>Learn to code smarter.</p>
+        <footer>
+          <cite>— Alberto Basalo</cite>
+        </footer>
+      </blockquote>
+      <PostMeta
+        date={entry.data.date ?? ""}
+        category={entry.data.category ?? ""}
+      />
+    </footer>
+  </article>
+</Layout>
+
+<style>
+  nav[aria-label="breadcrumb"] ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    padding: 0;
+    margin: 0 0 1rem;
+    list-style: none;
+  }
+
+  .blog-content :global(a) {
+    color: var(--ab-primary);
+  }
+
+  .blog-content :global(img) {
+    max-width: 100%;
+    height: auto;
+  }
+</style>

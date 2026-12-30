@@ -1,0 +1,42 @@
+---
+import Hero from "@components/Hero.astro";
+import BlogList from "@components/BlogList.astro";
+import Layout, { type LayoutProps } from "@layouts/Layout.astro";
+
+const layout: LayoutProps = {
+  title: "Blog — AI-Driven Development en español",
+  description:
+    "Artículos sobre programación con Inteligencia Artificial: metodologías, herramientas y procedimientos.",
+};
+
+const hero = {
+  title: "Blog",
+  subtitle:
+    "Metodologías, herramientas y procedimientos para programar mejor con IA.",
+  cta: {
+    link: "",
+    text: "Learn to code smarter",
+  },
+};
+---
+
+<Layout layout={layout}>
+  <Hero hero={hero} />
+  <nav aria-label="Categorías del blog" class="blog-categories">
+    <a href="/blog/herramientas/">Herramientas</a>
+    <a href="/blog/procedimientos/">Procedimientos</a>
+  </nav>
+  <main>
+    <BlogList />
+  </main>
+</Layout>
+
+<style>
+  .blog-categories {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+</style>

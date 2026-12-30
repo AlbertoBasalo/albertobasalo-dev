@@ -9,12 +9,13 @@
 ### Getting started
 
 1. Open [albertobasalo.dev](https://albertobasalo.dev/).
-2. Open [Courses](https://albertobasalo.dev/cursos/) or [Consulting](https://albertobasalo.dev/consultoria).
-3. Select a course or service. Read its details and use the contact link.
+2. Open [Courses](https://albertobasalo.dev/cursos/), [Blog](https://albertobasalo.dev/blog/), or [Consulting](https://albertobasalo.dev/consultoria).
+3. Select a course, article, or service. Read its details and use the contact link.
 
 ### Learn more
 
 - **Find training:** open [Training](https://albertobasalo.dev/formacion) to see the training options.
+- **Read articles:** open [Blog](https://albertobasalo.dev/blog/) for AI-driven development articles.
 - **See experience:** open [Portfolio](https://albertobasalo.dev/portfolio) to see companies and partners.
 - **Learn about AIDD:** open [AIDDbot](https://aiddbot.com/).
 
@@ -25,7 +26,7 @@
 1. Install Node.js 26.10.0 and Bun 1.5.0, as used in Cloudflare Pages.
 2. Run `bun install --frozen-lockfile`.
 3. Run `bun run dev`.
-4. Check that the home page and the course catalog open in the browser.
+4. Check that the home page, the course catalog, and the blog open in the browser.
 
 ### Useful documents
 

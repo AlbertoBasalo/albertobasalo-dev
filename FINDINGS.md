@@ -19,4 +19,4 @@
 
 - `bun run test` only prints a message. The project has no automated regression tests. **Found by:** review of `package.json`.
 - Generated files under `.astro/` are tracked in Git. **Found by:** repository tree review.
-- The blog collection has a schema but no published article routes or entries. **Found by:** source and repository tree review. Address this in the article migration.
+- Two migrated articles linked to course slugs that do not exist on this site (`ai-native-engineers`, `vs-code-copilot`). Those links now point to `/cursos/`. **Found by:** blog migration link audit.
