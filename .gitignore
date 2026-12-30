@@ -4,3 +4,6 @@
 /coverage
 /logs
 /temp
+
+# generated build output
+/dist/
