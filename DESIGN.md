@@ -201,7 +201,7 @@ Guía para agentes. Los tokens YAML son los valores normativos. La prosa indica 
 
 Este repositorio es la fuente única de verdad de la identidad visual 2027. Los sitios `albertobasalo.dev`, `aicode.academy` y `aiddbot.com`, las slides de Marp y los gráficos de redes copian o importan desde aquí. Los cambios de marca se hacen solo en este repo.
 
-La interfaz es sobria: menos es más. Profesional, técnica y legible. Un solo símbolo `A_`, tres familias tipográficas y la paleta Atlántico Eléctrico. El azul marca la acción. El verde marca el resalte. El ámbar avisa. El rojo queda para errores.
+La interfaz es sobria: menos es más. Profesional, técnica y legible. Un solo símbolo `A_`, tres familias tipográficas y la paleta Atlántico Eléctrico. Decora en verde, actúa en azul, resalta algo muy top en amarillo. El rojo queda para errores.
 
 Antes de diseñar o implementar:
 
@@ -214,7 +214,7 @@ Los tokens de color de primer nivel (`colors.primary`, `colors.bg`, …) son el 
 
 ## Colors
 
-Paleta **Atlántico Eléctrico**. Azul = acción (botones, enlaces). Verde = resalte. Ámbar = avisos y anuncios, con moderación. Rojo = solo errores.
+Paleta **Atlántico Eléctrico**. Uso de color (decidido 30/12/2026): **decora en verde, actúa en azul, resalta algo muy top en amarillo**. Rojo = solo errores. Fuente: repo de identidad.
 
 Contraste WCAG AA: texto normal ≥ 4.5:1 sobre fondo. Los pares de `@brand/BRAND_2027.md` ya están calculados.
 
@@ -225,13 +225,16 @@ Contraste WCAG AA: texto normal ≥ 4.5:1 sobre fondo. Los pares de `@brand/BRAN
 | Texto | `--ab-text` | `#0F172A` | `#E2E8F0` |
 | Texto apagado | `--ab-muted` | `#475569` | `#94A3B8` |
 | Borde | `--ab-border` | `#CBD5E1` | `#1E293B` |
-| Primario | `--ab-primary` | `#2563EB` | `#60A5FA` |
+| Primario (acción) | `--ab-primary` | `#2563EB` | `#60A5FA` |
 | Texto sobre primario | `--ab-on-primary` | `#FFFFFF` | `#070D19` |
-| Resalte | `--ab-accent` | `#047E58` | `#34D399` |
-| Aviso | `--ab-warning` | `#B05109` | `#FBBF24` |
+| Resalte (decoración) | `--ab-accent` | `#047E58` | `#34D399` |
+| Aviso (CTA top) | `--ab-warning` | `#B05109` | `#FBBF24` |
 | Error | `--ab-error` | `#DC2626` | `#F87171` |
 
-- Los CTA son outline: texto y borde `--ab-primary` sobre el fondo. El par `--ab-on-primary` queda para badges y piezas rellenas, no para botones.
+- **Verde (`--ab-accent`):** decoración y resalte. Bordes de sección o tarjeta, chips de icono, marcadores `//`, tintes de hero, énfasis y selección de texto. No uses azul ni ámbar para decorar.
+- **Azul (`--ab-primary`):** solo acción. Enlaces, botones, `role="button"`, foco y estados hover/focus de controles. Nunca decorativo.
+- **Ámbar (`--ab-warning`):** solo un CTA muy prominente o un anuncio excepcional. Como máximo uno por vista; en duda, no lo uses. No cycles ni bordes decorativos en ámbar.
+- Los CTA habituales son outline: texto y borde `--ab-primary` sobre el fondo. El par `--ab-on-primary` queda para badges y piezas rellenas, no para botones.
 - Error claro `#DC2626` sobre superficie `#EDF2F7` solo llega a ≥ 3:1: válido para iconos y bordes. El texto de error va sobre el fondo.
 - En CSS de producto, usa las variables `--ab-*`. No copies hex sueltos si el token existe.
 - Borra el azul de Pico `#0172ad`, el violeta `#8b5cf6` y la paleta anterior (`#3B82F6`, `#22C55E`, `#8B5CF6`).
@@ -307,9 +310,10 @@ Implementa con HTML semántico y Blades CSS (`@sveti/blades` 3.1.4). Importa `@b
 - **Hover:** tinte suave `--ab-primary-hover-fill`, sin relleno sólido.
 - **Toggle de tema:** también sin fondo de superficie; clase `.ab-theme-toggle`.
 - **Enlaces:** `--ab-primary`.
-- **Tarjetas:** `--ab-surface`, borde `--ab-border`, radio 16 px.
-- **Resalte / mark:** verde `--ab-accent` con moderación.
-- **Avisos:** `--ab-warning`.
+- **Tarjetas:** `--ab-surface`, borde `--ab-border`, radio 16 px. Acento superior decorativo en `--ab-accent` (verde), no en primario ni warning.
+- **Icon chips y hero tint:** `--ab-accent`.
+- **Resalte / mark / `//`:** verde `--ab-accent`.
+- **CTA top excepcional:** `--ab-warning` (ámbar), como máximo uno; en duda, no.
 - **Errores:** `--ab-error`.
 - **Inputs:** foco con primario; inválido con error; válido con accent.
 

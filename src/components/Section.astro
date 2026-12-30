@@ -22,19 +22,9 @@ const id = section.title
     section.cards && section.cards.length > 0 && (
       <main class="grid">
         {section.cards.map((card) => (
-          <article
-            class:list={[
-              "ab-card",
-              card.accent && `ab-card--${card.accent}`,
-            ]}
-          >
+          <article class="ab-card">
             {card.icon && (
-              <span
-                class:list={[
-                  "ab-card-icon",
-                  card.accent && `ab-card-icon--${card.accent}`,
-                ]}
-              >
+              <span class="ab-card-icon">
                 <LucideIcon name={card.icon} />
               </span>
             )}

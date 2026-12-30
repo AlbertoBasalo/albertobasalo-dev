@@ -3,8 +3,6 @@ export type Cta = {
   link: string;
 };
 
-export type CardAccent = "primary" | "accent" | "warning";
-
 export type CardIcon =
   | "file-code"
   | "boxes"
@@ -19,7 +17,6 @@ export type Card = {
   description: string;
   cta?: Cta;
   icon?: CardIcon;
-  accent?: CardAccent;
 };
 
 export type SectionProps = {
