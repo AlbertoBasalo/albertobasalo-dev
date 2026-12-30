@@ -29,7 +29,6 @@ export type FormacionContent = {
     catalog: { text: string; link: string; icon?: CtaIcon };
   };
   why: SectionProps;
-  services: SectionProps;
   custom: SectionProps;
 };
 
@@ -49,7 +48,7 @@ export const FORMACION: FormacionContent = {
     },
   },
   featured: {
-    title: "Cursos destacados",
+    title: "Catálogo de cursos",
     subtitle: "Empieza por el curso completo o por el foco en especificaciones.",
     courses: [
       {
@@ -76,9 +75,32 @@ export const FORMACION: FormacionContent = {
       },
     ],
     catalog: {
-      text: "Ver catálogo completo",
+      text: "Ver catálogo de cursos",
       link: "/cursos/",
       icon: "book-open",
+    },
+  },
+  custom: {
+    title: "Cursos a medida para tu empresa o academia",
+    subtitle: "El contenido y el formato se adaptan a tu equipo.",
+    cards: [
+      {
+        title: "Tu contenido",
+        description:
+          "Escoge editor (VsCode, Cursor, etc.) y agente (Claude, Gemini, Copilot, Codex, etc.).",
+        icon: "sliders-horizontal",
+      },
+      {
+        title: "Tu formato",
+        description:
+          "En directo o en vídeo, con tu calendario, tu bonificación o tus requisitos.",
+        icon: "calendar-days",
+      },
+    ],
+    cta: {
+      text: "Contacta conmigo en LinkedIn",
+      link: "https://www.linkedin.com/in/albertobasalo/",
+      icon: "linkedin",
     },
   },
   why: {
@@ -100,57 +122,9 @@ export const FORMACION: FormacionContent = {
       },
     ],
     cta: {
-      text: "Ver cursos de IA para desarrolladores",
+      text: "Ver catálogo de cursos",
       link: "/cursos/",
       icon: "book-open",
-    },
-  },
-  services: {
-    title: "¿En qué te puedo formar?",
-    subtitle:
-      "Formación freelance para academias y consultoras del sector TI.",
-    cards: [
-      {
-        title: "AI-DD",
-        description:
-          "Metodología AI-Driven Development para subir la productividad sin perder calidad.",
-        icon: "bot",
-      },
-      {
-        title: "Clean Code",
-        description:
-          "Software más mantenible y escalable, listo para evolucionar con IA.",
-        icon: "sparkles",
-      },
-      {
-        title: "Testing",
-        description:
-          "Pruebas útiles para ganar tranquilidad y desplegar con confianza.",
-        icon: "shield-check",
-      },
-    ],
-  },
-  custom: {
-    title: "Cursos a medida para tu empresa/academia",
-    subtitle: "El contenido y el formato se adaptan a tu equipo.",
-    cards: [
-      {
-        title: "Tu contenido",
-        description:
-          "Escoge editor (VsCode, Cursor, etc.) y agente (Claude, Gemini, Copilot, Codex, etc.).",
-        icon: "sliders-horizontal",
-      },
-      {
-        title: "Tu formato",
-        description:
-          "En directo o en video, con tu calendario, tu bonificación o tus requisitos.",
-        icon: "calendar-days",
-      },
-    ],
-    cta: {
-      text: "Contacta conmigo en LinkedIn",
-      link: "https://www.linkedin.com/in/albertobasalo/",
-      icon: "mail",
     },
   },
 };

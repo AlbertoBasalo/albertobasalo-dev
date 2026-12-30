@@ -45,20 +45,34 @@ import PrimaryComment from "./PrimaryComment.astro";
         external
       />
     </article>
-    <article>
-      <div>
-        <cite
-          >Además, novedad en Udemy: <a
-            href="https://www.udemy.com/course/spec-driven-development-inteligente/?referralCode=D67B0EB2BD294D29A5B7"
-            >Spec-Driven Development Inteligente</a
-          ></cite
-        >
-      </div>
-      <div>
-        <cite
-          >Catálogo completo de cursos: <a href="/cursos/">Ver cursos</a></cite
-        >
-      </div>
+    <article class="ab-promo-sdd">
+      <p class="ab-section-lead">Además, novedad en Udemy:</p>
+      <CtaLink
+        href="https://www.udemy.com/course/spec-driven-development-inteligente/?referralCode=D67B0EB2BD294D29A5B7"
+        text="Spec-Driven Development Inteligente"
+        icon="graduation-cap"
+        external
+      />
+      <p class="ab-section-lead">
+        Catálogo completo de cursos: <a href="/cursos/">Ver cursos</a>
+      </p>
     </article>
   </footer>
 </aside>
+
+<style>
+  .ab-promo-sdd {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--ab-space-sm);
+  }
+
+  .ab-promo-sdd :global(a[role="button"]) {
+    margin-top: 0;
+  }
+
+  .ab-promo-sdd .ab-section-lead {
+    margin: 0;
+  }
+</style>

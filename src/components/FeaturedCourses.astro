@@ -27,6 +27,13 @@ const { title, subtitle, courses, catalog } = Astro.props;
   <header>
     <h2>{title}</h2>
     <p class="ab-section-lead">{subtitle}</p>
+    <p class="ab-featured-catalog">
+      <CtaLink
+        href={catalog.link}
+        text={catalog.text}
+        icon={catalog.icon ?? "book-open"}
+      />
+    </p>
   </header>
   <main class="grid">
     {
@@ -44,21 +51,18 @@ const { title, subtitle, courses, catalog } = Astro.props;
       ))
     }
   </main>
-  <footer>
-    <CtaLink
-      href={catalog.link}
-      text={catalog.text}
-      icon={catalog.icon ?? "arrow-right"}
-    />
-  </footer>
 </section>
 
 <style>
-  .ab-featured footer {
-    margin-block-start: var(--ab-space-section-inner);
+  .ab-featured-catalog {
+    margin: var(--ab-space-md) 0 0;
   }
 
   .ab-featured :global(a[role="button"]) {
     margin-top: var(--ab-space-md);
+  }
+
+  .ab-featured-catalog :global(a[role="button"]) {
+    margin-top: 0;
   }
 </style>
