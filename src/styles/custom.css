@@ -92,7 +92,14 @@ article {
   flex-shrink: 0;
 }
 
-.ab-cta {
+/*
+ * Beat Blades `a[role=button]{display:inline-block}` (0,1,1).
+ * Without this, flex `gap` is ignored and icons stick to the label.
+ */
+a.ab-cta[role="button"],
+a.ab-cta.ab-cta-top[role="button"],
+button.ab-cta,
+a.ab-cta {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -110,6 +117,9 @@ a.ab-cta.outline[role="button"] {
 /* Single amber top CTA · beat Pico a[role=button] outline styles */
 a.ab-cta-top[role="button"],
 a.ab-cta.ab-cta-top[role="button"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background-color: var(--ab-warning);
   border: 1px solid var(--ab-warning);
   color: var(--ab-on-primary);
