@@ -114,23 +114,31 @@ a.ab-cta.outline[role="button"] {
   gap: var(--ab-cta-gap);
 }
 
-/* Single amber top CTA · beat Pico a[role=button] outline styles */
+/*
+ * Single amber top CTA · light outline (not solid fill).
+ * Transparent bg, amber border/text/icon; Inter body; nav-sized padding.
+ * Beats Pico a[role=button] brand font + solid primary styles.
+ */
 a.ab-cta-top[role="button"],
 a.ab-cta.ab-cta-top[role="button"] {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background-color: var(--ab-warning);
-  border: 1px solid var(--ab-warning);
-  color: var(--ab-on-primary);
-  text-decoration: none;
-  font-family: var(--ab-font-brand);
-  font-weight: 400;
-  letter-spacing: 0.01em;
-  border-radius: var(--ab-radius);
-  padding: var(--ab-cta-pad-y) var(--ab-cta-pad-x);
   gap: var(--ab-cta-gap);
-  line-height: 1.2;
+  background-color: transparent;
+  border: 1px solid var(--ab-warning);
+  color: var(--ab-warning);
+  text-decoration: none;
+  font-family: var(--ab-font-body);
+  font-weight: 400;
+  font-size: 1rem;
+  letter-spacing: normal;
+  border-radius: var(--ab-radius);
+  /* Match nav link weight · not the larger outline-button padding */
+  padding: 0.3rem 0.65rem;
+  line-height: 1.5;
+  box-shadow: none;
+  filter: none;
 }
 
 a.ab-cta-top[role="button"]:hover,
@@ -139,10 +147,11 @@ a.ab-cta-top[role="button"]:active,
 a.ab-cta.ab-cta-top[role="button"]:hover,
 a.ab-cta.ab-cta-top[role="button"]:focus,
 a.ab-cta.ab-cta-top[role="button"]:active {
-  background-color: var(--ab-warning);
+  background-color: color-mix(in srgb, var(--ab-warning) 12%, transparent);
   border-color: var(--ab-warning);
-  color: var(--ab-on-primary);
-  filter: brightness(1.05);
+  color: var(--ab-warning);
+  box-shadow: none;
+  filter: none;
 }
 
 a.ab-cta-top[role="button"]:focus-visible {
