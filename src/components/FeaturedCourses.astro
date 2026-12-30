@@ -3,7 +3,6 @@ type Course = {
   title: string;
   description: string;
   cta: { text: string; link: string; external?: boolean };
-  accent: "primary" | "accent" | "warning";
 };
 
 type Props = {
@@ -24,7 +23,7 @@ const { title, subtitle, courses, catalog } = Astro.props;
   <main class="grid">
     {
       courses.map((course) => (
-        <article class={`ab-card ab-card--${course.accent}`}>
+        <article class="ab-card">
           <h3>{course.title}</h3>
           <p>{course.description}</p>
           <a
