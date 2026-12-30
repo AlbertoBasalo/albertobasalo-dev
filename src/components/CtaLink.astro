@@ -1,0 +1,49 @@
+---
+import LucideIcon from "./LucideIcon.astro";
+import type { CtaIcon } from "./Section.types";
+
+type Props = {
+  href: string;
+  text: string;
+  icon?: CtaIcon;
+  iconPosition?: "before" | "after";
+  class?: string;
+  external?: boolean;
+  /** Outline pico button (default), amber top CTA, or plain text link. */
+  variant?: "outline" | "top" | "link";
+};
+
+const {
+  href,
+  text,
+  icon,
+  iconPosition,
+  class: className = "",
+  external = href.startsWith("http"),
+  variant = "outline",
+} = Astro.props;
+
+const afterIcons = new Set<CtaIcon>(["arrow-right", "external-link"]);
+const position =
+  iconPosition ?? (icon && afterIcons.has(icon) ? "after" : "before");
+---
+
+<a
+  href={href}
+  {...(variant !== "link" ? { role: "button" } : {})}
+  class:list={[
+    variant === "top" && "ab-cta-top",
+    variant === "outline" && "outline",
+    "ab-cta",
+    className,
+  ]}
+  {...(external ? { target: "_blank", rel: "noopener" } : {})}
+>
+  {icon && position === "before" && (
+    <LucideIcon name={icon} class="ab-cta-icon" size={16} />
+  )}
+  <span>{text}</span>
+  {icon && position === "after" && (
+    <LucideIcon name={icon} class="ab-cta-icon" size={16} />
+  )}
+</a>

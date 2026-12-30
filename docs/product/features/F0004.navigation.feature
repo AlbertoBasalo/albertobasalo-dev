@@ -9,8 +9,10 @@ Feature: Site navigation
   Scenario: Navigate from a public page
     Given a visitor opens a public page
     When the visitor uses the header or footer
-    Then the visitor can reach the home page, training, courses, blog, and portfolio
-    And the footer links to consulting and legal pages
+    Then the header menu shows Formación, Blog, and Portfolio
+    And the header shows one amber CTA to the Udemy SDD course
+    And the footer links to AIDDbot, consulting, courses, and legal pages
+    And Formación links to the course catalog at /cursos/
 
   @SC0009
   Scenario: Select a theme

@@ -36,11 +36,12 @@ export const HOME: Home = {
       {
         title: "Consultoría",
         description:
-          "Ayudo a equipos a integrar IA en su desarrollo sin perder mantenibilidad.",
+          "Integra la IA en tu equipo sin perder el control del código.",
         icon: "sliders-horizontal",
         cta: {
           text: "Quiero integrar IA en el SDLC",
           link: "/consultoria",
+          icon: "arrow-right",
         },
       },
       {
@@ -50,7 +51,8 @@ export const HOME: Home = {
         icon: "sparkles",
         cta: {
           text: "Necesito usar mejor las herramientas IA",
-          link: "/formacion",
+          link: "/formacion/",
+          icon: "arrow-right",
         },
       },
     ],
@@ -82,6 +84,7 @@ export const HOME: Home = {
     cta: {
       text: "My agente AIDDbot te ayuda a implementar AI-Driven Development",
       link: "https://aiddbot.com/",
+      icon: "external-link",
     },
   },
   bestPractices: {
@@ -134,6 +137,7 @@ export const HOME: Home = {
     cta: {
       text: "Contacta conmigo en LinkedIn",
       link: "https://www.linkedin.com/in/albertobasalo/",
+      icon: "mail",
     },
   },
 };
