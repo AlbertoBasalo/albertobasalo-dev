@@ -1,24 +1,39 @@
-# albertobasalo-dev
-# Alberto Basalo web site
+# Alberto Basalo
 
-Astro project for [Alberto Basalo](https://albertobasalo.dev)
+> The public site helps software professionals and companies find training and consulting in AI-driven development.
 
-Identidad visual 2027 copiada desde [AlbertoBasalo/albertobasalo](https://github.com/AlbertoBasalo/albertobasalo). Los cambios de marca se hacen solo en ese repositorio.
+**Status:** production. See [where we are going](ROADMAP.md) and [what is new](CHANGELOG.md).
 
-[Repository](https://github.com/AlbertoBasalo/albertobasalo-dev)
+## Use it
 
-## Desarrollo y publicación
+### Getting started
 
-- Instala las dependencias con `bun install --frozen-lockfile`.
-- Compila en local, si lo necesitas, con `bun run build`.
-- Sube cambios a `master`. Cloudflare Pages compila y genera una vista previa.
-- Comprueba que la vista previa corresponde al commit de `master` que quieres publicar.
-- Ejecuta `git fetch origin` y comprueba que tu `master` local coincide con el commit aprobado. Ejecuta `bun run release` para promoverlo a `production` sin forzar.
-- Cloudflare Pages compila en producción al subir cambios a `production`. Usa `bun install --frozen-lockfile && bun run build` y publica `dist/`.
-- No guardes `dist/` en Git.
+1. Open [albertobasalo.dev](https://albertobasalo.dev/).
+2. Open [Courses](https://albertobasalo.dev/cursos/), [Blog](https://albertobasalo.dev/blog/), or [Consulting](https://albertobasalo.dev/consultoria).
+3. Select a course, article, or service. Read its details and use the contact link.
+
+### Learn more
+
+- **Find training:** open [Training](https://albertobasalo.dev/formacion) to see the training options.
+- **Read articles:** open [Blog](https://albertobasalo.dev/blog/) for AI-driven development articles.
+- **See experience:** open [Portfolio](https://albertobasalo.dev/portfolio) to see companies and partners.
+- **Learn about AIDD:** open [AIDDbot](https://aiddbot.com/).
+
+## Develop it
+
+### Set it up
+
+1. Install Node.js 26.10.0 and Bun 1.5.0, as used in Cloudflare Pages.
+2. Run `bun install --frozen-lockfile`.
+3. Run `bun run dev`.
+4. Check that the home page, the course catalog, and the blog open in the browser.
+
+### Useful documents
+
+- [BOARD](BOARD.md): who does what now.
+- [AGENTS](AGENTS.md): the [product](AGENTS.md#product), the [technology](AGENTS.md#programming), and [how we make a change](AGENTS.md#process).
+- [DESIGN](DESIGN.md): the shared brand. Its source is the [identity repository](https://github.com/AlbertoBasalo/albertobasalo).
 
 ---
 
-**Author** · [X-Twitter](https://x.com/albertobasalo) · [LinkedIn](https://www.linkedin.com/in/albertobasalo/)  
-**Courses in Spanish** · [A.I. Code Academy](https://aicode.academy)
-**Repository** · [GitHub / AIDDbot](https://github.com/AIDDbot/AIDDbot)
+Made by [Alberto Basalo](https://albertobasalo.dev/) · [X](https://x.com/albertobasalo) · [LinkedIn](https://www.linkedin.com/in/albertobasalo/) · [GitHub](https://github.com/AlbertoBasalo) · [Repository](https://github.com/AlbertoBasalo/albertobasalo-dev) · [AI Code Academy](https://aicode.academy/) · [AIDDbook](https://aiddlabs.github.io/AIDDbook/)

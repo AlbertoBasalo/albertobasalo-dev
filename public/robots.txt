@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Allow: /blog/
+Allow: /cursos/
 
 Sitemap: https://albertobasalo.dev/sitemap-index.xml 

@@ -26,14 +26,15 @@ const blogSchema = z.object({
 	slug: z.string().min(1),
 	category: z.string().min(1),
 	date: z.string().min(1),
+	draft: z.boolean().optional(),
 });
 
 /**
  * Blog collection
- * Defines a collection of blog posts
+ * Defines a collection of blog posts (Spanish is the site default; no /es path)
  */
 const blogCollection = defineCollection({
-	loader: glob({ pattern: "**/*.md", base: "./src/content/blog/es" }),
+	loader: glob({ pattern: "**/*.md", base: "./src/content/blog" }),
 	schema: blogSchema,
 });
 
