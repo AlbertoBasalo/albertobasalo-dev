@@ -48,24 +48,13 @@ article {
   color: var(--ab-text);
 }
 
-/* Card accents · Atlántico Eléctrico */
+/* Card accents · decorate in green (accent), never blue or amber */
 .ab-card {
   position: relative;
+  border-top: var(--ab-card-accent-width) solid var(--ab-accent);
   transition:
     border-color 0.2s ease-in-out,
     transform 0.2s ease-in-out;
-}
-
-.ab-card--primary {
-  border-top: var(--ab-card-accent-width) solid var(--ab-primary);
-}
-
-.ab-card--accent {
-  border-top: var(--ab-card-accent-width) solid var(--ab-accent);
-}
-
-.ab-card--warning {
-  border-top: var(--ab-card-accent-width) solid var(--ab-warning);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -82,23 +71,8 @@ article {
   height: 2.5rem;
   margin-bottom: 0.75rem;
   border-radius: var(--ab-radius);
-  background: color-mix(in srgb, var(--ab-primary) 14%, transparent);
-  color: var(--ab-primary);
-}
-
-.ab-card-icon--primary {
-  background: color-mix(in srgb, var(--ab-primary) 14%, transparent);
-  color: var(--ab-primary);
-}
-
-.ab-card-icon--accent {
   background: color-mix(in srgb, var(--ab-accent) 16%, transparent);
   color: var(--ab-accent);
-}
-
-.ab-card-icon--warning {
-  background: color-mix(in srgb, var(--ab-warning) 16%, transparent);
-  color: var(--ab-warning);
 }
 
 .ab-icon {
@@ -106,16 +80,16 @@ article {
   height: 1.25rem;
 }
 
-/* Hero presence */
+/* Hero presence · decorative tint in accent green */
 #hero.container {
-  border-left: var(--ab-card-accent-width) solid var(--ab-primary);
-  background: color-mix(in srgb, var(--ab-primary) 7%, var(--ab-surface));
+  border-left: var(--ab-card-accent-width) solid var(--ab-accent);
+  background: color-mix(in srgb, var(--ab-accent) 7%, var(--ab-surface));
 }
 
 #hero .ab-claim {
-  color: var(--ab-primary);
+  color: var(--ab-accent);
 }
 
 blockquote {
-  border-left: 4px solid var(--ab-primary);
+  border-left: 4px solid var(--ab-accent);
 }

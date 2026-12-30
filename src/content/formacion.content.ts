@@ -20,7 +20,6 @@ export type FormacionContent = {
       title: string;
       description: string;
       cta: { text: string; link: string; external?: boolean };
-      accent: "primary" | "accent" | "warning";
     }>;
     catalog: { text: string; link: string };
   };
@@ -57,7 +56,6 @@ export const FORMACION: FormacionContent = {
           link: "https://www.trainingit.es/producto/programacion-inteligente-ia/",
           external: true,
         },
-        accent: "primary",
       },
       {
         title: "Spec-Driven Development Inteligente",
@@ -68,7 +66,6 @@ export const FORMACION: FormacionContent = {
           link: "https://www.udemy.com/course/spec-driven-development-inteligente/?referralCode=D67B0EB2BD294D29A5B7",
           external: true,
         },
-        accent: "accent",
       },
     ],
     catalog: {
@@ -86,14 +83,12 @@ export const FORMACION: FormacionContent = {
         description:
           "Pasa del Vibe Coding al desarrollo mantenible y de calidad. Especificaciones claras y reglas para alinear agentes, programadores y negocio.",
         icon: "file-code",
-        accent: "primary",
       },
       {
         title: "Real World",
         description:
           "Ejemplos con aplicaciones no triviales listas para producción con documentación y pruebas. No sólo greenfield, también software legacy.",
         icon: "boxes",
-        accent: "accent",
       },
     ],
     cta: {
@@ -111,21 +106,18 @@ export const FORMACION: FormacionContent = {
         description:
           "Metodología AI-Driven Development para subir la productividad sin perder calidad.",
         icon: "bot",
-        accent: "primary",
       },
       {
         title: "Clean Code",
         description:
           "Software más mantenible y escalable, listo para evolucionar con IA.",
         icon: "sparkles",
-        accent: "accent",
       },
       {
         title: "Testing",
         description:
           "Pruebas útiles para ganar tranquilidad y desplegar con confianza.",
         icon: "shield-check",
-        accent: "warning",
       },
     ],
   },
@@ -138,14 +130,12 @@ export const FORMACION: FormacionContent = {
         description:
           "Escoge editor (VsCode, Cursor, etc.) y agente (Claude, Gemini, Copilot, Codex, etc.).",
         icon: "sliders-horizontal",
-        accent: "primary",
       },
       {
         title: "Tu formato",
         description:
           "En directo o en video, con tu calendario, tu bonificación o tus requisitos.",
         icon: "calendar-days",
-        accent: "accent",
       },
     ],
     cta: {
