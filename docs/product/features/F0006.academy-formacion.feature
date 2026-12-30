@@ -12,7 +12,8 @@ Feature: Academy training content in Formación
       Given a visitor opens /formacion
       When the visitor reads the page
       Then the hero states that AI will change the job for good
-      And the visitor sees Spec Driven Development and Real World value cards
-      And the visitor sees custom course cards for content and format choices
+      And near the top the visitor sees a prominent link to the course catalog
       And the visitor sees featured links to Programación Inteligente and Spec-Driven Development Inteligente
-      And the visitor can open the course catalog and a contact link
+      And near the top the visitor sees custom course cards for content and format choices with a contact link
+      And the visitor sees Spec Driven Development and Real World value cards
+      And the obsolete topic list section is absent

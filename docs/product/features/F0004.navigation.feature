@@ -10,7 +10,7 @@ Feature: Site navigation
     Given a visitor opens a public page
     When the visitor uses the header or footer
     Then the header menu shows Formación, Blog, and Portfolio
-    And the header shows one amber CTA to the Udemy SDD course
+    And the header does not show a Udemy course CTA
     And the footer links to AIDDbot, consulting, courses, and legal pages
     And Formación links to the course catalog at /cursos/
 

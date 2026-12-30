@@ -1,6 +1,5 @@
 ---
 import BrandMark from "@components/BrandMark.astro";
-import CtaLink from "@components/CtaLink.astro";
 
 type NavItem = {
   href: string;
@@ -12,11 +11,6 @@ const navItems: NavItem[] = [
   { href: "/blog/", text: "Blog" },
   { href: "/portfolio/", text: "Portfolio" },
 ];
-
-const udemyCta = {
-  href: "https://www.udemy.com/course/spec-driven-development-inteligente/?referralCode=D67B0EB2BD294D29A5B7",
-  text: "SDD en Udemy",
-};
 ---
 
 <header>
@@ -37,15 +31,6 @@ const udemyCta = {
           </li>
         ))
       }
-      <li class="ab-nav-cta">
-        <CtaLink
-          href={udemyCta.href}
-          text={udemyCta.text}
-          icon="graduation-cap"
-          variant="top"
-          external
-        />
-      </li>
       <li>
         <button
           id="theme-toggle"
@@ -135,16 +120,6 @@ const udemyCta = {
     color: var(--ab-text);
   }
 
-  .ab-nav-cta {
-    display: flex;
-    align-items: center;
-  }
-
-  .ab-nav-cta :global(.ab-cta-top) {
-    white-space: nowrap;
-    font-size: inherit;
-  }
-
   #theme-toggle {
     display: inline-flex;
     align-items: center;
@@ -164,15 +139,6 @@ const udemyCta = {
     header nav > ul {
       width: 100%;
       justify-content: flex-start;
-    }
-
-    .ab-nav-cta {
-      flex: 1 1 auto;
-    }
-
-    .ab-nav-cta :global(.ab-cta-top) {
-      width: 100%;
-      justify-content: center;
     }
   }
 </style>
