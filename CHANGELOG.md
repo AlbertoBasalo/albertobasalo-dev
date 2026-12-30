@@ -2,6 +2,16 @@
 
 > Each entry describes a change that affects visitors. A completed goal comes here from [ROADMAP](ROADMAP.md).
 
+## 1.2.0 - 2026-12-30
+
+### Added
+
+- Visitors find the remaining aicode.academy training messages on `/formacion`: value propositions, featured courses, and custom company training.
+
+### Changed
+
+- The UI uses stronger Atlántico Eléctrico accents on cards, icons, and the hero in light and dark themes.
+
 ## 1.1.0 - 2026-12-30
 
 ### Added

@@ -1,0 +1,57 @@
+---
+type Course = {
+  title: string;
+  description: string;
+  cta: { text: string; link: string; external?: boolean };
+  accent: "primary" | "accent" | "warning";
+};
+
+type Props = {
+  title: string;
+  subtitle: string;
+  courses: Course[];
+  catalog: { text: string; link: string };
+};
+
+const { title, subtitle, courses, catalog } = Astro.props;
+---
+
+<section id="cursos-destacados" class="container ab-featured">
+  <header>
+    <h2>{title}</h2>
+    <p class="ab-section-lead">{subtitle}</p>
+  </header>
+  <main class="grid">
+    {
+      courses.map((course) => (
+        <article class={`ab-card ab-card--${course.accent}`}>
+          <h3>{course.title}</h3>
+          <p>{course.description}</p>
+          <a
+            role="button"
+            class="outline"
+            href={course.cta.link}
+            {...(course.cta.external
+              ? { target: "_blank", rel: "noopener" }
+              : {})}
+          >
+            {course.cta.text}
+          </a>
+        </article>
+      ))
+    }
+  </main>
+  <footer>
+    <a role="button" class="outline" href={catalog.link}>{catalog.text}</a>
+  </footer>
+</section>
+
+<style>
+  .ab-featured footer {
+    margin-block-start: 24px;
+  }
+
+  .ab-featured :global(a[role="button"]) {
+    margin-top: 0.75rem;
+  }
+</style>

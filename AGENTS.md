@@ -23,6 +23,7 @@
 - **[Portfolio](docs/product/features/F0003.portfolio.feature):** visitors see Alberto's experience and training partners.
 - **[Site navigation](docs/product/features/F0004.navigation.feature):** visitors navigate the site, select a theme, and read legal pages.
 - **[Article publication](docs/product/features/F0005.articles.feature):** visitors browse and read blog articles at `/blog/`.
+- **[Academy training content](docs/product/features/F0006.academy-formacion.feature):** visitors find the remaining aicode.academy training messages inside `/formacion`.
 - **Out of scope:** course enrollment, payment, user accounts, and training delivery. The site gives information and links to the services.
 - **Planned:** see the [ROADMAP](ROADMAP.md). Do not implement plans without approval.
 

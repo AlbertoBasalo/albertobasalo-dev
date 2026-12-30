@@ -4,8 +4,8 @@ article {
   border: 1px solid var(--ab-border);
   border-radius: var(--ab-radius-lg);
   padding: var(--ab-container-padding);
-  margin-left: 0rem;
-  margin-right: 0rem;
+  margin-left: 0;
+  margin-right: 0;
   max-width: 100%;
 }
 
@@ -26,6 +26,15 @@ article {
   color: var(--ab-accent);
 }
 
+.muted {
+  color: var(--ab-muted);
+}
+
+.ab-section-lead {
+  color: var(--ab-muted);
+  margin: 0;
+}
+
 .center {
   display: flex;
   flex-direction: column;
@@ -37,4 +46,76 @@ article {
 
 .ab-claim {
   color: var(--ab-text);
+}
+
+/* Card accents · Atlántico Eléctrico */
+.ab-card {
+  position: relative;
+  transition:
+    border-color 0.2s ease-in-out,
+    transform 0.2s ease-in-out;
+}
+
+.ab-card--primary {
+  border-top: var(--ab-card-accent-width) solid var(--ab-primary);
+}
+
+.ab-card--accent {
+  border-top: var(--ab-card-accent-width) solid var(--ab-accent);
+}
+
+.ab-card--warning {
+  border-top: var(--ab-card-accent-width) solid var(--ab-warning);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ab-card:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.ab-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-bottom: 0.75rem;
+  border-radius: var(--ab-radius);
+  background: color-mix(in srgb, var(--ab-primary) 14%, transparent);
+  color: var(--ab-primary);
+}
+
+.ab-card-icon--primary {
+  background: color-mix(in srgb, var(--ab-primary) 14%, transparent);
+  color: var(--ab-primary);
+}
+
+.ab-card-icon--accent {
+  background: color-mix(in srgb, var(--ab-accent) 16%, transparent);
+  color: var(--ab-accent);
+}
+
+.ab-card-icon--warning {
+  background: color-mix(in srgb, var(--ab-warning) 16%, transparent);
+  color: var(--ab-warning);
+}
+
+.ab-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+/* Hero presence */
+#hero.container {
+  border-left: var(--ab-card-accent-width) solid var(--ab-primary);
+  background: color-mix(in srgb, var(--ab-primary) 7%, var(--ab-surface));
+}
+
+#hero .ab-claim {
+  color: var(--ab-primary);
+}
+
+blockquote {
+  border-left: 4px solid var(--ab-primary);
 }

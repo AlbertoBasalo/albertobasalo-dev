@@ -37,6 +37,8 @@ export const HOME: Home = {
         title: "Consultoría",
         description:
           "Ayudo a equipos a integrar IA en su desarrollo sin perder mantenibilidad.",
+        icon: "sliders-horizontal",
+        accent: "primary",
         cta: {
           text: "Quiero integrar IA en el SDLC",
           link: "/consultoria",
@@ -46,6 +48,8 @@ export const HOME: Home = {
         title: "Formación",
         description:
           "Formación práctica en herramientas IA para programadores profesionales.",
+        icon: "sparkles",
+        accent: "accent",
         cta: {
           text: "Necesito usar mejor las herramientas IA",
           link: "/formacion",
@@ -60,15 +64,24 @@ export const HOME: Home = {
     cards: [
       {
         title: "Human in the Loop",
-        description: "El programador sigue tomando las decisiones importantes. La IA acelera el desarrollo.",
+        description:
+          "El programador sigue tomando las decisiones importantes. La IA acelera el desarrollo.",
+        icon: "bot",
+        accent: "primary",
       },
       {
         title: "Rules Over Tools",
-        description: "La productividad no depende del agente, sino del contexto y las reglas que recibe.",
+        description:
+          "La productividad no depende del agente, sino del contexto y las reglas que recibe.",
+        icon: "file-code",
+        accent: "accent",
       },
       {
         title: "Spec Driven Development",
-        description: "Especificaciones claras para alinear agentes, programadores y negocio.",
+        description:
+          "Especificaciones claras para alinear agentes, programadores y negocio.",
+        icon: "boxes",
+        accent: "warning",
       },
     ],
     cta: {
@@ -85,17 +98,23 @@ export const HOME: Home = {
         title: "Arquitectura",
         description:
           "Diseño de sistemas mantenibles: desde monolitos bien estructurados hasta arquitecturas distribuidas.",
+        icon: "boxes",
+        accent: "primary",
       },
       {
         title: "Testing",
         description:
           "Implanta testing útil y mantenible para reducir bugs y desplegar con confianza.",
+        icon: "shield-check",
+        accent: "accent",
       },
       {
         title: "Refactoring",
         description:
           "Reduce deuda técnica y moderniza aplicaciones legacy sin poner en riesgo producción.",
-      }
+        icon: "sparkles",
+        accent: "warning",
+      },
     ],
   },
   technologies: {
@@ -105,14 +124,16 @@ export const HOME: Home = {
     cards: [
       {
         title: "AI Powered IDEs",
-        description:
-          "Antigravity, Cursor, IntelliJ, VSCode.",
+        description: "Antigravity, Cursor, IntelliJ, VSCode.",
+        icon: "file-code",
+        accent: "primary",
       },
       {
         title: "AI Dev Agents",
-        description:
-          "ClaudeCode, Codex, Copilot, OpenCode.",
-      }
+        description: "ClaudeCode, Codex, Copilot, OpenCode.",
+        icon: "bot",
+        accent: "accent",
+      },
     ],
   },
   us: {
