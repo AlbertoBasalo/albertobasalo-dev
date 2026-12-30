@@ -21,10 +21,10 @@ export const HOME: Home = {
   },
   hero: {
     title: "Alberto Basalo",
-    subtitle: "Consultoría y formación para crear software profesional con IA.",
+    subtitle: "Consultoría y formación para desarrollar con IA.",
     cards: [],
     cta: {
-      text: "Inteligencia aplicada",
+      text: "Inteligencia aplicada_",
       link: "",
     },
   },
