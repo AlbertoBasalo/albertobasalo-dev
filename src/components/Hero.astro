@@ -1,5 +1,6 @@
 ---
 import BlinkCursor from "@components/BlinkCursor.astro";
+import CtaLink from "@components/CtaLink.astro";
 import PrimaryComment from "@components/PrimaryComment.astro";
 import type { Cta } from "./Section.types";
 
@@ -44,9 +45,12 @@ const claimLabel = claimText.endsWith("_")
   {
     action && (
       <footer>
-        <a role="button" class="outline" href={action.link} rel="noopener">
-          {action.text}
-        </a>
+        <CtaLink
+          href={action.link}
+          text={action.text}
+          icon={action.icon}
+          iconPosition={action.iconPosition}
+        />
       </footer>
     )
   }
@@ -60,6 +64,9 @@ const claimLabel = claimText.endsWith("_")
 
   #hero .hero-tagline {
     margin: 0.5rem 0 0;
+    font-size: clamp(2.5rem, 2rem + 2.8vw, 3.75rem);
+    line-height: 1.1;
+    color: var(--ab-text);
   }
 
   #hero footer {

@@ -1,27 +1,22 @@
 ---
 import BrandMark from "@components/BrandMark.astro";
+import CtaLink from "@components/CtaLink.astro";
 
 type NavItem = {
   href: string;
   text: string;
-  external?: boolean;
 };
+
 const navItems: NavItem[] = [
-  { href: "/cursos/", text: "Cursos" },
+  { href: "/formacion/", text: "Formación" },
   { href: "/blog/", text: "Blog" },
-  { href: "/formacion", text: "Formación" },
-  { href: "/portfolio", text: "Portfolio" },
-  {
-    href: "https://aiddbot.com/",
-    text: "AIDDbot",
-    external: true,
-  },
-  {
-    href: "https://www.udemy.com/course/spec-driven-development-inteligente/?referralCode=D67B0EB2BD294D29A5B7",
-    text: "SDD@Udemy",
-    external: true,
-  },
+  { href: "/portfolio/", text: "Portfolio" },
 ];
+
+const udemyCta = {
+  href: "https://www.udemy.com/course/spec-driven-development-inteligente/?referralCode=D67B0EB2BD294D29A5B7",
+  text: "SDD en Udemy",
+};
 ---
 
 <header>
@@ -35,16 +30,22 @@ const navItems: NavItem[] = [
       </li>
     </ul>
     <ul>
-      {navItems.map((item) => (
-        <li>
-          <a
-            href={item.href}
-            {...(item.external && { target: "_blank", rel: "noopener" })}
-          >
-            {item.text}
-          </a>
-        </li>
-      ))}
+      {
+        navItems.map((item) => (
+          <li>
+            <a href={item.href}>{item.text}</a>
+          </li>
+        ))
+      }
+      <li class="ab-nav-cta">
+        <CtaLink
+          href={udemyCta.href}
+          text={udemyCta.text}
+          icon="graduation-cap"
+          variant="top"
+          external
+        />
+      </li>
       <li>
         <button
           id="theme-toggle"
@@ -105,6 +106,16 @@ const navItems: NavItem[] = [
   header nav {
     flex-wrap: wrap;
     row-gap: 0.5rem;
+    column-gap: 0.5rem;
+    align-items: center;
+  }
+
+  header nav > ul {
+    flex-wrap: wrap;
+    row-gap: 0.5rem;
+    column-gap: 0.25rem;
+    align-items: center;
+    max-width: 100%;
   }
 
   .ab-brand {
@@ -123,6 +134,15 @@ const navItems: NavItem[] = [
     color: var(--ab-text);
   }
 
+  .ab-nav-cta {
+    display: flex;
+    align-items: center;
+  }
+
+  .ab-nav-cta :global(.ab-cta-top) {
+    white-space: nowrap;
+  }
+
   #theme-toggle {
     display: inline-flex;
     align-items: center;
@@ -131,6 +151,27 @@ const navItems: NavItem[] = [
     height: 2.25rem;
     padding: 0;
     cursor: pointer;
+  }
+
+  @media (max-width: 575px) {
+    header nav {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    header nav > ul {
+      width: 100%;
+      justify-content: flex-start;
+    }
+
+    .ab-nav-cta {
+      flex: 1 1 auto;
+    }
+
+    .ab-nav-cta :global(.ab-cta-top) {
+      width: 100%;
+      justify-content: center;
+    }
   }
 </style>
 

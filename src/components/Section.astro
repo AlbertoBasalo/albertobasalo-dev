@@ -1,4 +1,5 @@
 ---
+import CtaLink from "./CtaLink.astro";
 import LucideIcon from "./LucideIcon.astro";
 import PrimaryComment from "./PrimaryComment.astro";
 
@@ -33,7 +34,15 @@ const id = section.title
               {card.title}
             </h3>
             <p>{card.description}</p>
-            {card.cta && <a href={card.cta.link}>{card.cta.text}</a>}
+            {card.cta && (
+              <CtaLink
+                href={card.cta.link}
+                text={card.cta.text}
+                icon={card.cta.icon ?? "arrow-right"}
+                iconPosition={card.cta.iconPosition}
+                variant="link"
+              />
+            )}
           </article>
         ))}
       </main>
@@ -42,16 +51,12 @@ const id = section.title
   {
     section.cta && (
       <footer>
-        <a
+        <CtaLink
           href={section.cta.link}
-          role="button"
-          class="outline"
-          {...(section.cta.link.startsWith("http")
-            ? { target: "_blank", rel: "noopener" }
-            : {})}
-        >
-          {section.cta.text}
-        </a>
+          text={section.cta.text}
+          icon={section.cta.icon}
+          iconPosition={section.cta.iconPosition}
+        />
       </footer>
     )
   }
@@ -61,4 +66,5 @@ const id = section.title
   .grid + footer {
     margin-block-start: 24px;
   }
+
 </style>

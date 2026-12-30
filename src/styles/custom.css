@@ -80,13 +80,62 @@ article {
   height: 1.25rem;
 }
 
-/* Hero presence · decorative tint in accent green */
+.ab-cta-icon {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+}
+
+.ab-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  vertical-align: middle;
+}
+
+/* Single amber top CTA · beat Pico a[role=button] outline styles */
+a.ab-cta-top[role="button"],
+a.ab-cta.ab-cta-top[role="button"] {
+  background-color: var(--ab-warning);
+  border: 1px solid var(--ab-warning);
+  color: var(--ab-on-primary);
+  text-decoration: none;
+  font-family: var(--ab-font-brand);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  border-radius: var(--ab-radius);
+  padding: 0.45rem 0.9rem;
+  line-height: 1.2;
+}
+
+a.ab-cta-top[role="button"]:hover,
+a.ab-cta-top[role="button"]:focus,
+a.ab-cta-top[role="button"]:active,
+a.ab-cta.ab-cta-top[role="button"]:hover,
+a.ab-cta.ab-cta-top[role="button"]:focus,
+a.ab-cta.ab-cta-top[role="button"]:active {
+  background-color: var(--ab-warning);
+  border-color: var(--ab-warning);
+  color: var(--ab-on-primary);
+  filter: brightness(1.05);
+}
+
+a.ab-cta-top[role="button"]:focus-visible {
+  outline: 2px solid var(--ab-warning);
+  outline-offset: 2px;
+}
+
+/* Hero presence · decorative tint in accent green; slogan stays neutral */
 #hero.container {
   border-left: var(--ab-card-accent-width) solid var(--ab-accent);
   background: color-mix(in srgb, var(--ab-accent) 7%, var(--ab-surface));
 }
 
 #hero .ab-claim {
+  color: var(--ab-text);
+}
+
+#hero .ab-claim .blink-cursor {
   color: var(--ab-accent);
 }
 

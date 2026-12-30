@@ -1,5 +1,6 @@
 ---
 import BlinkCursor from "./BlinkCursor.astro";
+import CtaLink from "./CtaLink.astro";
 import PrimaryComment from "./PrimaryComment.astro";
 ---
 
@@ -29,22 +30,20 @@ import PrimaryComment from "./PrimaryComment.astro";
       </h3>
     </header>
     <article>
-      <a
-        role="button"
-        class="outline"
+      <CtaLink
         href="https://www.udemy.com/course/programacion-inteligente-desarrollo-profesional-con-ia/?referralCode=C007FD1664EEB37226B8"
-        target="_blank"
-        rel="noopener">Edición lite en Udemy</a
-      >
+        text="Edición lite en Udemy"
+        icon="graduation-cap"
+        external
+      />
     </article>
     <article>
-      <a
-        role="button"
-        class="outline"
+      <CtaLink
         href="https://www.trainingit.es/producto/programacion-inteligente-ia/"
-        target="_blank"
-        rel="noopener">Edición empresarial en TrainingIT</a
-      >
+        text="Edición empresarial en TrainingIT"
+        icon="external-link"
+        external
+      />
     </article>
     <article>
       <div>

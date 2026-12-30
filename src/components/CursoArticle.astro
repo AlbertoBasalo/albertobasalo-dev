@@ -1,4 +1,5 @@
 ---
+import CtaLink from "./CtaLink.astro";
 import PrimaryComment from "./PrimaryComment.astro";
 
 interface Props {
@@ -22,16 +23,14 @@ interface Props {
 const { curso } = Astro.props;
 const { subtitle, level, category, duration } = curso.data;
 const niveles = { Básico: 1, Intermedio: 2, Avanzado: 3 };
+const href = `/cursos/${curso.data.slug}/`;
 ---
 
 <article>
   <header>
     <h3>
       <PrimaryComment />
-      <a
-        href={`/cursos/${curso.data.slug}/`}
-        title={`Ver curso: ${curso.data.title}`}
-      >
+      <a href={href} title={`Ver curso: ${curso.data.title}`}>
         {curso.data.title}
       </a>
     </h3>
@@ -61,6 +60,9 @@ const niveles = { Básico: 1, Intermedio: 2, Avanzado: 3 };
       {duration && <li>{duration}</li>}
     </ul>
     <p>{curso.data.description}</p>
+    <p>
+      <CtaLink href={href} text="Ver temario" icon="book-open" />
+    </p>
   </header>
 </article>
 

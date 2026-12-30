@@ -1,4 +1,5 @@
 ---
+import CtaLink from "@components/CtaLink.astro";
 import Hero from "@components/Hero.astro";
 import CursoList from "@components/CursoList.astro";
 import Section from "@components/Section.astro";
@@ -23,9 +24,11 @@ const hero = {
 const cta = {
   title: "¿Quieres organizar un curso en tu empresa/academia?",
   subtitle: "Puedo ajustar el temario y herramientas a tus necesidades",
+  cards: [] as [],
   cta: {
     text: "Contacta con Alberto Basalo",
     link: "https://www.linkedin.com/in/albertobasalo/",
+    icon: "mail" as const,
   },
 };
 ---
@@ -36,13 +39,12 @@ const cta = {
   <aside class="center">
     <h2>Spec-Driven Development Inteligente</h2>
     <p>Curso corto focalizado en el desarrollo de software con IA</p>
-    <a
-      role="button"
-      class="outline"
+    <CtaLink
       href="https://www.udemy.com/course/spec-driven-development-inteligente/?referralCode=D67B0EB2BD294D29A5B7"
-      target="_blank"
-      rel="noopener">Novedad en Udemy</a
-    >
+      text="Novedad en Udemy"
+      icon="graduation-cap"
+      external
+    />
     <hr />
   </aside>
 

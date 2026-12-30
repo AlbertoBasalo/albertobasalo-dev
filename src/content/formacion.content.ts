@@ -1,4 +1,4 @@
-import type { SectionProps } from "../components/Section.types";
+import type { CtaIcon, SectionProps } from "../components/Section.types";
 
 export type FormacionContent = {
   layout: {
@@ -19,9 +19,14 @@ export type FormacionContent = {
     courses: Array<{
       title: string;
       description: string;
-      cta: { text: string; link: string; external?: boolean };
+      cta: {
+        text: string;
+        link: string;
+        external?: boolean;
+        icon?: CtaIcon;
+      };
     }>;
-    catalog: { text: string; link: string };
+    catalog: { text: string; link: string; icon?: CtaIcon };
   };
   why: SectionProps;
   services: SectionProps;
@@ -55,6 +60,7 @@ export const FORMACION: FormacionContent = {
           text: "Curso estrella en TrainingIT",
           link: "https://www.trainingit.es/producto/programacion-inteligente-ia/",
           external: true,
+          icon: "external-link",
         },
       },
       {
@@ -65,12 +71,14 @@ export const FORMACION: FormacionContent = {
           text: "Novedad en Udemy",
           link: "https://www.udemy.com/course/spec-driven-development-inteligente/?referralCode=D67B0EB2BD294D29A5B7",
           external: true,
+          icon: "graduation-cap",
         },
       },
     ],
     catalog: {
       text: "Ver catálogo completo",
       link: "/cursos/",
+      icon: "book-open",
     },
   },
   why: {
@@ -94,6 +102,7 @@ export const FORMACION: FormacionContent = {
     cta: {
       text: "Ver cursos de IA para desarrolladores",
       link: "/cursos/",
+      icon: "book-open",
     },
   },
   services: {
@@ -141,6 +150,7 @@ export const FORMACION: FormacionContent = {
     cta: {
       text: "Contacta conmigo en LinkedIn",
       link: "https://www.linkedin.com/in/albertobasalo/",
+      icon: "mail",
     },
   },
 };
