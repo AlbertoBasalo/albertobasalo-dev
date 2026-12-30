@@ -12,6 +12,7 @@
 > [!NOTE]
 > These goals need a decision before work starts.
 
-### 1. Visitors reach the remaining training content from one site
+### 1. Promote Phase 3 after preview review
 
-- **Unknown:** which remaining pages to keep, replace, or redirect. Approve the URL map before retiring the old domain paths.
+- When the Cloudflare preview for `/formacion` and the visual refresh looks correct, promote `master` to `production`.
+- Then promote the aicode.academy redirect PR for the root, community, and legal paths.
