@@ -32,7 +32,7 @@ article {
 
 .ab-section-lead {
   color: var(--ab-muted);
-  margin: 0;
+  margin: var(--ab-space-sm) 0 0;
 }
 
 .center {
@@ -41,7 +41,8 @@ article {
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 3rem 1rem;
+  gap: var(--ab-space-stack);
+  padding: var(--ab-space-xl) var(--ab-space-md);
 }
 
 .ab-claim {
@@ -52,9 +53,14 @@ article {
 .ab-card {
   position: relative;
   border-top: var(--ab-card-accent-width) solid var(--ab-accent);
+  padding: var(--ab-container-padding);
   transition:
     border-color 0.2s ease-in-out,
     transform 0.2s ease-in-out;
+}
+
+.ab-card > :last-child {
+  margin-bottom: 0;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -69,7 +75,7 @@ article {
   justify-content: center;
   width: 2.5rem;
   height: 2.5rem;
-  margin-bottom: 0.75rem;
+  margin-bottom: var(--ab-space-md);
   border-radius: var(--ab-radius);
   background: color-mix(in srgb, var(--ab-accent) 16%, transparent);
   color: var(--ab-accent);
@@ -80,13 +86,90 @@ article {
   height: 1.25rem;
 }
 
-/* Hero presence · decorative tint in accent green */
+.ab-cta-icon {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+}
+
+/*
+ * Beat Blades `a[role=button]{display:inline-block}` (0,1,1).
+ * Without this, flex `gap` is ignored and icons stick to the label.
+ */
+a.ab-cta[role="button"],
+a.ab-cta.ab-cta-top[role="button"],
+button.ab-cta,
+a.ab-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ab-cta-gap);
+  vertical-align: middle;
+}
+
+/* Breathing room for outline / button CTAs with icons */
+a.ab-cta[role="button"].outline,
+a.ab-cta.outline[role="button"] {
+  padding: var(--ab-cta-pad-y) var(--ab-cta-pad-x);
+  gap: var(--ab-cta-gap);
+}
+
+/*
+ * Single amber top CTA · light outline (not solid fill).
+ * Transparent bg, amber border/text/icon; Inter body; nav-sized padding.
+ * Beats Pico a[role=button] brand font + solid primary styles.
+ */
+a.ab-cta-top[role="button"],
+a.ab-cta.ab-cta-top[role="button"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ab-cta-gap);
+  background-color: transparent;
+  border: 1px solid var(--ab-warning);
+  color: var(--ab-warning);
+  text-decoration: none;
+  font-family: var(--ab-font-body);
+  font-weight: 400;
+  font-size: 1rem;
+  letter-spacing: normal;
+  border-radius: var(--ab-radius);
+  /* Match nav link weight · not the larger outline-button padding */
+  padding: 0.3rem 0.65rem;
+  line-height: 1.5;
+  box-shadow: none;
+  filter: none;
+}
+
+a.ab-cta-top[role="button"]:hover,
+a.ab-cta-top[role="button"]:focus,
+a.ab-cta-top[role="button"]:active,
+a.ab-cta.ab-cta-top[role="button"]:hover,
+a.ab-cta.ab-cta-top[role="button"]:focus,
+a.ab-cta.ab-cta-top[role="button"]:active {
+  background-color: color-mix(in srgb, var(--ab-warning) 12%, transparent);
+  border-color: var(--ab-warning);
+  color: var(--ab-warning);
+  box-shadow: none;
+  filter: none;
+}
+
+a.ab-cta-top[role="button"]:focus-visible {
+  outline: 2px solid var(--ab-warning);
+  outline-offset: 2px;
+}
+
+/* Hero presence · decorative tint in accent green; slogan stays neutral */
 #hero.container {
   border-left: var(--ab-card-accent-width) solid var(--ab-accent);
   background: color-mix(in srgb, var(--ab-accent) 7%, var(--ab-surface));
 }
 
 #hero .ab-claim {
+  color: var(--ab-text);
+}
+
+#hero .ab-claim .blink-cursor {
   color: var(--ab-accent);
 }
 

@@ -1,15 +1,23 @@
 ---
+import CtaLink from "./CtaLink.astro";
+import type { CtaIcon } from "./Section.types";
+
 type Course = {
   title: string;
   description: string;
-  cta: { text: string; link: string; external?: boolean };
+  cta: {
+    text: string;
+    link: string;
+    external?: boolean;
+    icon?: CtaIcon;
+  };
 };
 
 type Props = {
   title: string;
   subtitle: string;
   courses: Course[];
-  catalog: { text: string; link: string };
+  catalog: { text: string; link: string; icon?: CtaIcon };
 };
 
 const { title, subtitle, courses, catalog } = Astro.props;
@@ -26,31 +34,31 @@ const { title, subtitle, courses, catalog } = Astro.props;
         <article class="ab-card">
           <h3>{course.title}</h3>
           <p>{course.description}</p>
-          <a
-            role="button"
-            class="outline"
+          <CtaLink
             href={course.cta.link}
-            {...(course.cta.external
-              ? { target: "_blank", rel: "noopener" }
-              : {})}
-          >
-            {course.cta.text}
-          </a>
+            text={course.cta.text}
+            icon={course.cta.icon ?? (course.cta.external ? "external-link" : "book-open")}
+            external={course.cta.external}
+          />
         </article>
       ))
     }
   </main>
   <footer>
-    <a role="button" class="outline" href={catalog.link}>{catalog.text}</a>
+    <CtaLink
+      href={catalog.link}
+      text={catalog.text}
+      icon={catalog.icon ?? "arrow-right"}
+    />
   </footer>
 </section>
 
 <style>
   .ab-featured footer {
-    margin-block-start: 24px;
+    margin-block-start: var(--ab-space-section-inner);
   }
 
   .ab-featured :global(a[role="button"]) {
-    margin-top: 0.75rem;
+    margin-top: var(--ab-space-md);
   }
 </style>

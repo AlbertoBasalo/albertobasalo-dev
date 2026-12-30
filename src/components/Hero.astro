@@ -1,5 +1,6 @@
 ---
 import BlinkCursor from "@components/BlinkCursor.astro";
+import CtaLink from "@components/CtaLink.astro";
 import PrimaryComment from "@components/PrimaryComment.astro";
 import type { Cta } from "./Section.types";
 
@@ -8,9 +9,11 @@ export type HeroProps = {
   subtitle: string;
   cta?: Cta;
 };
-const { hero, subtitleComment = false } = Astro.props as {
+const { hero, subtitleComment = false, megaClaim = false } = Astro.props as {
   hero: HeroProps;
   subtitleComment?: boolean;
+  /** Giant home-only slogan with blinking cursor. */
+  megaClaim?: boolean;
 };
 const { title, subtitle, cta } = hero;
 const claim = cta && !cta.link ? cta : undefined;
@@ -19,6 +22,7 @@ const claimText = claim?.text ?? "";
 const claimLabel = claimText.endsWith("_")
   ? claimText.slice(0, -1)
   : claimText;
+const showBlink = megaClaim && claimText.endsWith("_");
 ---
 
 <section id="hero" class="container">
@@ -27,26 +31,38 @@ const claimLabel = claimText.endsWith("_")
   </header>
   {
     claim && (
-      <p class="ab-claim hero-tagline">
+      <p
+        class:list={[
+          "ab-claim",
+          megaClaim ? "hero-tagline" : "hero-area-claim",
+        ]}
+      >
         <span>
           {claimLabel}
-          <BlinkCursor />
+          {showBlink && <BlinkCursor />}
         </span>
       </p>
     )
   }
-  <main>
-    <p class="ab-section-lead">
-      {subtitleComment && <PrimaryComment />}
-      {subtitle}
-    </p>
-  </main>
+  {
+    subtitle && (
+      <main>
+        <p class="ab-section-lead">
+          {subtitleComment && <PrimaryComment />}
+          {subtitle}
+        </p>
+      </main>
+    )
+  }
   {
     action && (
       <footer>
-        <a role="button" class="outline" href={action.link} rel="noopener">
-          {action.text}
-        </a>
+        <CtaLink
+          href={action.link}
+          text={action.text}
+          icon={action.icon}
+          iconPosition={action.iconPosition}
+        />
       </footer>
     )
   }
@@ -59,10 +75,25 @@ const claimLabel = claimText.endsWith("_")
   }
 
   #hero .hero-tagline {
-    margin: 0.5rem 0 0;
+    margin: var(--ab-space-sm) 0 0;
+    font-family: var(--ab-font-brand);
+    font-size: clamp(2.5rem, 2rem + 2.8vw, 3.75rem);
+    line-height: 1.1;
+    color: var(--ab-text);
+  }
+
+  /* Area headlines · h2 scale, neutral — not the home mega slogan */
+  #hero .hero-area-claim {
+    margin: var(--ab-space-sm) 0 0;
+    font-family: var(--ab-font-brand);
+    font-weight: 400;
+    font-size: clamp(1.45rem, 1.2rem + 1vw, 2rem);
+    line-height: 1.2;
+    letter-spacing: 0.01em;
+    color: var(--ab-text);
   }
 
   #hero footer {
-    margin-block-start: 1rem;
+    margin-block-start: var(--ab-space-md);
   }
 </style>

@@ -1,6 +1,5 @@
 ---
 import BrandMark from "@components/BrandMark.astro";
-import PrimaryComment from "@components/PrimaryComment.astro";
 export type DocNavItem = {
   href: string;
   text: string;
@@ -10,15 +9,15 @@ const currentYear = new Date().getFullYear();
 
 const friendlyLinks = [
   { href: "https://aicode.academy", text: "A.I. code academy" },
-  { href: "https://aiddbot.com", text: "AI-DD Bot" },
+  { href: "https://aiddbot.com/", text: "AIDDbot" },
 ];
 
 export const DOC_NAV: DocNavItem[] = [
   { href: "/consultoria", text: "Consultoría" },
-  { href: "/formacion", text: "Formación" },
+  { href: "/formacion/", text: "Formación" },
   { href: "/cursos/", text: "Cursos" },
   { href: "/blog/", text: "Blog" },
-  { href: "/portfolio", text: "Portfolio" },
+  { href: "/portfolio/", text: "Portfolio" },
 ];
 
 const links = [
@@ -44,9 +43,12 @@ const legalLinks = [
           <span class="ab-brand">Alberto Basalo</span>
         </a>
       </h3>
-      <h4>
-        <PrimaryComment /> AI code quality.
-      </h4>
+      <p class="ab-footer-slogan">
+        Inteligencia aplicada<span class="ab-footer-cursor" aria-hidden="true">_</span>
+      </p>
+      <p class="ab-footer-tagline">
+        Consultoría y formación para desarrollar con IA.
+      </p>
       <ul>
         {friendlyLinks.map((link) => (
           <li>
@@ -108,7 +110,8 @@ const legalLinks = [
 <style>
   footer {
     border-top: 1px solid var(--ab-border);
-    margin-top: 1rem;
+    margin-top: 0;
+    padding-block: var(--ab-space-lg);
   }
 
   .ab-brand-lockup {
@@ -122,5 +125,30 @@ const legalLinks = [
 
   .ab-brand {
     white-space: nowrap;
+  }
+
+  .ab-footer-slogan {
+    margin: 0 0 var(--ab-space-xs);
+    font-family: var(--ab-font-brand);
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.3;
+    letter-spacing: 0.01em;
+    color: var(--ab-text);
+  }
+
+  .ab-footer-cursor {
+    color: var(--ab-accent);
+    font-family: var(--ab-font-code);
+    animation: none;
+    opacity: 1;
+  }
+
+  .ab-footer-tagline {
+    margin: 0 0 var(--ab-space-md);
+    font-family: var(--ab-font-body);
+    font-size: 0.95rem;
+    line-height: 1.4;
+    color: var(--ab-muted);
   }
 </style>

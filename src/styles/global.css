@@ -1,12 +1,43 @@
 :root {
+  /* Spacing scale · DESIGN 4/8/16/24/32/48, responsive clamps */
+  --ab-space-xs: 0.25rem; /* 4px */
+  --ab-space-sm: 0.5rem; /* 8px */
+  --ab-space-md: 1rem; /* 16px */
+  --ab-space-lg: 1.5rem; /* 24px */
+  --ab-space-xl: 2rem; /* 32px */
+  --ab-space-2xl: 3rem; /* 48px */
+  --ab-space-section: clamp(1.5rem, 3.2vw, 3rem);
+  --ab-space-section-inner: clamp(1rem, 2vw, 1.5rem);
+  --ab-space-stack: clamp(0.75rem, 1.5vw, 1.25rem);
+
   --ab-body-gutter: clamp(0.5rem, 1.2vw, 1rem);
-  --ab-page-gutter: clamp(0.5rem, 2vw, 1.5rem);
-  --ab-section-gutter: clamp(0.5rem, 1.8vw, 1.25rem);
-  --ab-section-block-space: clamp(0.75rem, 1.8vw, 1.5rem);
+  --ab-page-gutter: clamp(0.75rem, 2vw, 1.5rem);
+  --ab-section-gutter: clamp(0.75rem, 1.8vw, 1.25rem);
+  --ab-section-block-space: clamp(1rem, 2.2vw, 1.75rem);
   --ab-main-max-width: 64rem;
-  --ab-container-padding: 24px;
+  --ab-container-padding: clamp(1.25rem, 2.5vw, 1.75rem);
   --ab-card-accent-width: 4px;
+  /* ~0.5em clear ink-to-label; Lucide paths sit near the viewBox edge */
+  --ab-cta-gap: 0.65em;
+  --ab-cta-pad-y: 0.75rem;
+  --ab-cta-pad-x: 1.25rem;
+
+  /* Pico grid: slightly roomier cards */
+  --pico-grid-column-gap: var(--ab-space-lg);
+  --pico-grid-row-gap: var(--ab-space-lg);
+
   scroll-behavior: smooth;
+}
+
+@media (max-width: 575px) {
+  :root {
+    --ab-space-section: 1.25rem;
+    --ab-space-section-inner: 0.85rem;
+    --ab-space-stack: 0.65rem;
+    --ab-container-padding: 1.15rem;
+    --ab-cta-pad-y: 0.6rem;
+    --ab-cta-pad-x: 1rem;
+  }
 }
 
 body {
@@ -24,10 +55,16 @@ body {
   color: var(--ab-text);
 }
 
-main {
+/* Layout main · vertical rhythm between page blocks (not nested mains) */
+body > main {
   max-width: min(100%, var(--ab-main-max-width));
   margin-inline: auto;
   padding-inline: var(--ab-page-gutter);
+  padding-block: var(--ab-space-md);
+}
+
+body > main > * + * {
+  margin-block-start: var(--ab-space-section);
 }
 
 h1 {
@@ -36,7 +73,7 @@ h1 {
   font-size: clamp(2.15rem, 1.7rem + 1.8vw, 2.75rem);
   line-height: 1.15;
   letter-spacing: 0.01em;
-  margin-bottom: 1rem;
+  margin-bottom: var(--ab-space-md);
 }
 
 h2 {
@@ -45,7 +82,7 @@ h2 {
   font-size: clamp(1.45rem, 1.2rem + 1vw, 2rem);
   line-height: 1.2;
   letter-spacing: 0.01em;
-  margin-bottom: 0.75rem;
+  margin-bottom: var(--ab-space-sm);
 }
 
 h3 {
@@ -53,7 +90,7 @@ h3 {
   font-weight: 600;
   font-size: clamp(1.05rem, 1rem + 0.25vw, 1.25rem);
   line-height: 1.3;
-  margin-bottom: 0.5rem;
+  margin-bottom: var(--ab-space-sm);
 }
 
 h4 {
@@ -61,7 +98,7 @@ h4 {
   font-weight: 600;
   font-size: 1.05rem;
   line-height: 1.3;
-  margin-bottom: 0.5rem;
+  margin-bottom: var(--ab-space-sm);
 }
 
 article,
@@ -70,6 +107,24 @@ section {
   padding-right: var(--ab-section-gutter);
   padding-top: var(--ab-section-block-space);
   padding-bottom: var(--ab-section-block-space);
+}
+
+/* Section title block → content */
+.container > header,
+article > header,
+section > header {
+  margin-bottom: var(--ab-space-section-inner);
+}
+
+.container > footer,
+section > footer,
+article > footer {
+  margin-block-start: var(--ab-space-section-inner);
+}
+
+.container > main,
+section > main {
+  margin-block: 0;
 }
 
 @media (min-width: 768px) {
@@ -81,8 +136,12 @@ section {
   }
 }
 
-header {
-  margin-bottom: 1rem;
+body > header {
+  margin-bottom: var(--ab-space-lg);
+}
+
+body > footer {
+  margin-top: var(--ab-space-xl);
 }
 
 #theme-toggle .light,

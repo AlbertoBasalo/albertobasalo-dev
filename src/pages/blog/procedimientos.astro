@@ -12,10 +12,6 @@ const layout: LayoutProps = {
 const hero = {
   title: "Procedimientos",
   subtitle: "Indicaciones, reglas y plantillas para programar mejor con IA.",
-  cta: {
-    link: "",
-    text: "Inteligencia aplicada",
-  },
 };
 ---
 
@@ -37,9 +33,9 @@ const hero = {
   nav[aria-label="breadcrumb"] ul {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem 1rem;
+    gap: var(--ab-space-sm) var(--ab-space-md);
     padding: 0;
-    margin: 0 0 1rem;
+    margin: 0 0 var(--ab-space-section-inner);
     list-style: none;
   }
 </style>
