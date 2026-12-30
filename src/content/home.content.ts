@@ -36,7 +36,7 @@ export const HOME: Home = {
       {
         title: "Consultoría",
         description:
-          "Ayudo a equipos a integrar IA en su desarrollo sin perder mantenibilidad.",
+          "Integra la IA en tu equipo sin perder el control del código.",
         icon: "sliders-horizontal",
         cta: {
           text: "Quiero integrar IA en el SDLC",

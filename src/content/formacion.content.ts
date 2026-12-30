@@ -42,9 +42,9 @@ export const FORMACION: FormacionContent = {
   hero: {
     title: "Formación",
     subtitle:
-      "La IA no te quitará el trabajo, pero lo cambiará para siempre.",
+      "Formación práctica en IA para desarrolladores: cursos publicados y programas a medida.",
     cta: {
-      text: "Inteligencia aplicada",
+      text: "La IA no te quitará el trabajo, pero lo cambiará para siempre.",
       link: "",
     },
   },
