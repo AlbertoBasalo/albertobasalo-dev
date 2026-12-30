@@ -1,151 +1,20 @@
 ---
+import FeaturedCourses from "@components/FeaturedCourses.astro";
+import { FORMACION } from "@content/formacion.content";
 import Layout from "@layouts/Layout.astro";
 import Hero from "../components/Hero.astro";
-import Promo from "../components/Promo.astro";
 import Section from "../components/Section.astro";
-
-const FORMACION = {
-  layout: {
-    title: "Formación",
-    description:
-      "La industria del software evoluciona y tu también; no es magIA, es tecnología.",
-  },
-  hero: {
-    title: "Formación",
-    subtitle:
-      "La industria del software evoluciona y tu también; no es magIA, es tecnología.",
-    cta: {
-      text: "Learn to code Smarter",
-      link: "",
-    },
-  },
-  services: {
-    title: "¿En qué te puedo formar?",
-    subtitle:
-      "Ofrezco servicios como freelance para academias y consultoras del sector TI.",
-    cards: [
-      {
-        title: "AI-DD",
-        description:
-          "Aprende la metodología AI-Driven Development para aumentar la productividad sin perder calidad.",
-      },
-      {
-        title: "Clean Code",
-        description:
-          "Aprende a desarrollar un software más mantenible y escalable para adaptarlo al futuro.",
-      },
-      {
-        title: "Testing",
-        description:
-          "Aprende a probar tu código y su funcionalidad para ganar tranquilidad y confianza.",
-      },
-    ],
-  },
-  testing: {
-    title: "Testing",
-    subtitle: "Aprende a probar tu código para ganar tranquilidad.",
-    cards: [
-      {
-        title: "Jest o Vitest",
-        description:
-          "Pruebas unitarias de Node, Angular y cualquier variante de JavaScript.",
-      },
-      {
-        title: "Playwright",
-        description: "Versatilidad, velocidad e integración con IA.",
-      },
-    ],
-  },
-  aidd: {
-    title: "Desarrollo con IA",
-    subtitle: "La IA no te quitará el trabajo, pero lo cambiará para siempre.",
-    cards: [
-      {
-        title: "Metodología",
-        description:
-          "Aplica la metodología AI-Driven Development a todo el ciclo de desarrollo.",
-      },
-      {
-        title: "Editores",
-        description:
-          "Domina los AI powered IDEs más usados en el mercado: Copilot en Vscode, Cursor, ClaudeCode...",
-      },
-    ],
-    cta: {
-      text: "Ver todos los cursos",
-      link: "/cursos/",
-    },
-  },
-  clean: {
-    title: "Buenas prácticas",
-    subtitle:
-      "Aprende a desarrollar un software más mantenible y escalable... en un mundo con IA",
-    cards: [
-      {
-        title: "Clean Code",
-        description:
-          "Los básicos para humanos y agentes: nombres, complejidad, convenios, funciones y clases. Y un poco de documentación y pruebas.",
-      },
-      {
-        title: "Patrones de diseño",
-        description:
-          "Evita code-smells aplicando patrones de diseño: estructurales, de comportamiento y de creación.",
-      },
-    ],
-  },
-  ediciones: {
-    title: "Ediciones",
-    subtitle: "Todos los cursos se pueden bonificar por FUNDAE.",
-    cards: [
-      {
-        title: "En directo",
-        description:
-          "Escoge horarios y días para aprender en directo. Con un temario adaptado a tus necesidades.",
-      },
-      {
-        title: "En video",
-        description:
-          "Aprende a tu ritmo. Pero con mi ayuda en prácticas y chat de dudas.",
-      },
-    ],
-    cta: {
-      text: "Contacta conmigo en LinkedIn",
-      link: "https://www.linkedin.com/in/albertobasalo/",
-    },
-  },
-};
 ---
 
 <Layout layout={FORMACION.layout}>
   <Hero hero={FORMACION.hero} />
-
-  <aside class="center">
-    <h2>Spec-Driven Development Inteligente</h2>
-    <p>Curso corto focalizado en el desarrollo de software con IA</p>
-    <a
-      role="button"
-      class="outline"
-      href="https://www.udemy.com/course/spec-driven-development-inteligente/?referralCode=D67B0EB2BD294D29A5B7"
-      target="_blank"
-      rel="noopener">Novedad en Udemy</a
-    >
-    <hr />
-  </aside>
-
-  <aside class="center">
-    <h2>Catálogo de cursos</h2>
-    <p>
-      Siete cursos de programación con IA: entrada, especializaciones y visión
-      avanzada.
-    </p>
-    <a role="button" class="outline" href="/cursos/">Ir a /cursos</a>
-    <hr />
-  </aside>
-
+  <FeaturedCourses
+    title={FORMACION.featured.title}
+    subtitle={FORMACION.featured.subtitle}
+    courses={FORMACION.featured.courses}
+    catalog={FORMACION.featured.catalog}
+  />
+  <Section section={FORMACION.why} />
   <Section section={FORMACION.services} />
-  <Section section={FORMACION.aidd} />
-  <Section section={FORMACION.clean} />
-  <Section section={FORMACION.testing} />
-  <Section section={FORMACION.ediciones} />
-  <Promo />
+  <Section section={FORMACION.custom} />
 </Layout>

@@ -21,5 +21,6 @@ Feature: Professional services
   Scenario: Find training and contact options
     Given a visitor opens /formacion
     When the visitor reads the training options
-    Then the visitor sees a link to the course catalog
+    Then the visitor sees topics for AI-driven development, clean code, and testing
+    And the visitor sees a link to the course catalog
     And the visitor sees a link to contact Alberto

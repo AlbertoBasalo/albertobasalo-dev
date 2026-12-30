@@ -1,11 +1,11 @@
 ---
+import LucideIcon from "./LucideIcon.astro";
 import PrimaryComment from "./PrimaryComment.astro";
 
 import type { SectionProps } from "./Section.types";
 
 const { section } = Astro.props as { section: SectionProps };
 
-// replace spaces and dots with dashes ensure single dash
 const id = section.title
   ?.toLowerCase()
   .replace(/ /g, "-")
@@ -14,15 +14,30 @@ const id = section.title
 ---
 
 <section id={id} class="container">
-  <header class="">
-    <h2 class="">{section.title}</h2>
-    <span>{section.subtitle}</span>
+  <header>
+    <h2>{section.title}</h2>
+    <p class="ab-section-lead">{section.subtitle}</p>
   </header>
   {
     section.cards && section.cards.length > 0 && (
       <main class="grid">
         {section.cards.map((card) => (
-          <article>
+          <article
+            class:list={[
+              "ab-card",
+              card.accent && `ab-card--${card.accent}`,
+            ]}
+          >
+            {card.icon && (
+              <span
+                class:list={[
+                  "ab-card-icon",
+                  card.accent && `ab-card-icon--${card.accent}`,
+                ]}
+              >
+                <LucideIcon name={card.icon} />
+              </span>
+            )}
             <h3>
               <PrimaryComment />
               {card.title}
@@ -36,11 +51,11 @@ const id = section.title
   }
   {
     section.cta && (
-      <footer class="">
+      <footer>
         <a
           href={section.cta.link}
           role="button"
-          class=""
+          class="outline"
           {...(section.cta.link.startsWith("http")
             ? { target: "_blank", rel: "noopener" }
             : {})}
