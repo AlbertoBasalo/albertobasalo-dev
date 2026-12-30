@@ -18,7 +18,7 @@
 > [!TIP]
 > The last result of each person or agent.
 
-- `@agent`: PR #14 — mega slogan home-only; area headlines on /formacion and /consultoria; removed slogan CTAs from /cursos and /blog. Open, not merged.
+- `@agent`: PR #14 — mega slogan home-only; area headlines; footer/OG motto → Inteligencia aplicada_. Open, not merged.
 - `@agent`: Synced home hero copy with the GitHub profile README: slogan `Inteligencia aplicada_` and tagline `// Consultoría y formación para desarrollar con IA.`
 - `@agent`: Applied color-usage rule (decora en verde, actúa en azul, ámbar solo CTA top) on site styles and identity docs.
 - `@agent`: Phase 3 merged: academy messages on `/formacion` + visual refresh (albertobasalo-dev#6).
