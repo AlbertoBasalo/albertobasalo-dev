@@ -1,6 +1,6 @@
 ---
 title: "AIDD: Programar con IA"
-subtitle: "Programación asistida por Inteligencia Artificial. Code smarter, not harder!"
+subtitle: "Programación asistida por Inteligencia Artificial. Inteligencia aplicada."
 description: "La IA se ha incrustado en la industria del código. El Desarrollo Dirigido por Inteligencia Artificial (AIDD) es un paradigma de productividad y calidad."
 slug: "aidd-programar-con-ia"
 category: "procedimientos"
@@ -9,7 +9,7 @@ date: "2024-09-24"
 
 La **integración de la IA en programación** es cada vez más común y pronto será esencial. Conocer y usar esta tecnología marcará la diferencia entre profesionales y organizaciones.
 
-En este sitio te ayudaré a usar las _herramientas_ de IA más potentes junto con las _mejores prácticas_ para que puedas cumplir el lema: **code smarter, not harder**.
+En este sitio te ayudaré a usar las _herramientas_ de IA más potentes junto con las _mejores prácticas_ para que puedas cumplir el lema: **Inteligencia aplicada**.
 
 > 🦻 [Escucha Resumen del artículo como Audio Podcast](https://notebooklm.google.com/notebook/01d528a9-072d-4204-90ce-93e1b54a5fb4/audio)
 >

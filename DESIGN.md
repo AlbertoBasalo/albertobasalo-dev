@@ -236,11 +236,15 @@ Contraste WCAG AA: texto normal ≥ 4.5:1 sobre fondo. Los pares de `@brand/BRAN
 - En CSS de producto, usa las variables `--ab-*`. No copies hex sueltos si el token existe.
 - Borra el azul de Pico `#0172ad`, el violeta `#8b5cf6` y la paleta anterior (`#3B82F6`, `#22C55E`, `#8B5CF6`).
 
+## Slogan
+
+El slogan de marca es **Inteligencia aplicada** (decidido 30/12/2026). Sustituye “Learn to code smarter” y variantes. Úsalo tal cual, en español, sin variantes. Fuente: repo de identidad.
+
 ## Typography
 
 Tres familias, cada una con un trabajo:
 
-- **Audiowide** (solo 400): marca, anagrama, h1, h2, botones/CTA y claims cortos tipo “Learn to code smarter”. Nunca en párrafos.
+- **Audiowide** (solo 400): marca, anagrama, h1, h2, botones/CTA y claims cortos tipo “Inteligencia aplicada”. Nunca en párrafos.
 - **Inter** (400–700): cuerpo, h3, h4 y UI de lectura.
 - **Fira Code** (400–700, ligaduras activas): código, editores, screencasts y el `_` de cursor.
 

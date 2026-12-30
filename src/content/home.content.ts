@@ -24,7 +24,7 @@ export const HOME: Home = {
     subtitle: "Consultoría y formación para crear software profesional con IA.",
     cards: [],
     cta: {
-      text: "A.I. Code Quality",
+      text: "Inteligencia aplicada",
       link: "",
     },
   },

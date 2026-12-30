@@ -40,7 +40,7 @@ export const FORMACION: FormacionContent = {
     subtitle:
       "La IA no te quitará el trabajo, pero lo cambiará para siempre.",
     cta: {
-      text: "Learn to code smarter",
+      text: "Inteligencia aplicada",
       link: "",
     },
   },
