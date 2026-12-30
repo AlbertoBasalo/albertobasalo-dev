@@ -17,9 +17,10 @@
   --ab-main-max-width: 64rem;
   --ab-container-padding: clamp(1.25rem, 2.5vw, 1.75rem);
   --ab-card-accent-width: 4px;
-  --ab-cta-gap: 0.5em;
-  --ab-cta-pad-y: 0.7rem;
-  --ab-cta-pad-x: 1.15rem;
+  /* ~0.5em clear ink-to-label; Lucide paths sit near the viewBox edge */
+  --ab-cta-gap: 0.65em;
+  --ab-cta-pad-y: 0.75rem;
+  --ab-cta-pad-x: 1.25rem;
 
   /* Pico grid: slightly roomier cards */
   --pico-grid-column-gap: var(--ab-space-lg);
