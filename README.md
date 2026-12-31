@@ -8,15 +8,15 @@
 
 ### Getting started
 
-1. Open [albertobasalo.dev](https://albertobasalo.dev/).
-2. Open [Courses](https://albertobasalo.dev/cursos/), [Blog](https://albertobasalo.dev/blog/), or [Consulting](https://albertobasalo.dev/consultoria).
+1. Open [albertobasalo.com](https://albertobasalo.com/).
+2. Open [Courses](https://albertobasalo.com/cursos/), [Blog](https://albertobasalo.com/blog/), or [Consulting](https://albertobasalo.com/consultoria).
 3. Select a course, article, or service. Read its details and use the contact link.
 
 ### Learn more
 
-- **Find training:** open [Training](https://albertobasalo.dev/formacion) to see the training options.
-- **Read articles:** open [Blog](https://albertobasalo.dev/blog/) for AI-driven development articles.
-- **See experience:** open [Portfolio](https://albertobasalo.dev/portfolio) to see companies and partners.
+- **Find training:** open [Training](https://albertobasalo.com/formacion) to see the training options.
+- **Read articles:** open [Blog](https://albertobasalo.com/blog/) for AI-driven development articles.
+- **See experience:** open [Portfolio](https://albertobasalo.com/portfolio) to see companies and partners.
 - **Learn about AIDD:** open [AIDDbot](https://aiddbot.com/).
 
 ## Develop it
@@ -36,4 +36,4 @@
 
 ---
 
-Made by [Alberto Basalo](https://albertobasalo.dev/) · [X](https://x.com/albertobasalo) · [LinkedIn](https://www.linkedin.com/in/albertobasalo/) · [GitHub](https://github.com/AlbertoBasalo) · [Repository](https://github.com/AlbertoBasalo/albertobasalo-dev) · [AI Code Academy](https://aicode.academy/) · [AIDDbook](https://aiddlabs.github.io/AIDDbook/)
+Made by [Alberto Basalo](https://albertobasalo.com/) · [X](https://x.com/albertobasalo) · [LinkedIn](https://www.linkedin.com/in/albertobasalo/) · [GitHub](https://github.com/AlbertoBasalo) · [Repository](https://github.com/AlbertoBasalo/albertobasalo-dev) · [AI Code Academy](https://aicode.academy/) · [AIDDbook](https://aiddlabs.github.io/AIDDbook/)
