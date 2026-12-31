@@ -1,4 +1,4 @@
-# Alberto Basalo — Board
+# Alberto Basalo — Status
 
 > Current work on albertobasalo.dev, not its history.
 

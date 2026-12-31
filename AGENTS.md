@@ -93,7 +93,7 @@
 ### Tracking
 
 - **[ROADMAP](ROADMAP.md):** what we want. Only Alberto approves changes to goals and measures.
-- **[BOARD](BOARD.md):** who does what now. Read it when you start. Update it when you finish a step, cannot continue, or need a decision.
-- **Items of BOARD:** one line each, `@name`: task, and a maximum of 10 per section. Change only yours. Delegate in NEXT.
+- **[STATUS](STATUS.md):** who does what now. Read it when you start. Update it when you finish a step, cannot continue, or need a decision.
+- **Items of STATUS:** one line each, `@name`: task, and a maximum of 10 per section. Change only yours. Delegate in NEXT.
 - **[FINDINGS](FINDINGS.md):** broken behavior, risk, or debt. Read it when you start. Before each release, review the project and select what to correct. Delete a finding when its correction passes verification.
 - **[CHANGELOG](CHANGELOG.md):** what changed for visitors. Move a completed goal here from ROADMAP in the same commit.
