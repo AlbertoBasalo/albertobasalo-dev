@@ -1,7 +1,7 @@
 import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
 
-const SITE = "https://albertobasalo.dev";
+const SITE = "https://albertobasalo.com";
 
 export const GET: APIRoute = async () => {
   const [cursos, posts] = await Promise.all([

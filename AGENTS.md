@@ -63,7 +63,7 @@
 - `B1` The site SHALL retain published URLs or return an approved permanent redirect to an equivalent page. **Check:** HTTP status and destination for affected URLs.
 - `B2` The site SHALL compile from the lockfile without a committed build output. **Check:** frozen install and build in Cloudflare preview.
 - `B3` The UI SHALL follow the shared design system and support both themes, keyboard focus, and readable content on mobile. **Check:** affected pages at desktop and 375 px in both themes.
-- `B4` Each public page SHALL have a title, description, and canonical URL on albertobasalo.dev. **Check:** HTML metadata and sitemap.
+- `B4` Each public page SHALL have a title, description, and canonical URL on albertobasalo.com. **Check:** HTML metadata and sitemap.
 
 ## Process
 

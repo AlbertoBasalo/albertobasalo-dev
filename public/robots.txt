@@ -3,4 +3,4 @@ Allow: /
 Allow: /blog/
 Allow: /cursos/
 
-Sitemap: https://albertobasalo.dev/sitemap-index.xml 
+Sitemap: https://albertobasalo.com/sitemap-index.xml 
