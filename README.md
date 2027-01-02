@@ -2,7 +2,7 @@
 
 > The public site helps software professionals and companies find training and consulting in AI-driven development.
 
-**Status:** production. See [where we are going](ROADMAP.md) and [what is new](CHANGELOG.md).
+**Status:** production. See [where we are going](ROADMAP.md) and what is new in [CHANGELOG](CHANGELOG.md).
 
 ## Use it
 
@@ -17,7 +17,7 @@
 - **Find training:** open [Training](https://albertobasalo.com/formacion) to see the training options.
 - **Read articles:** open [Blog](https://albertobasalo.com/blog/) for AI-driven development articles.
 - **See experience:** open [Portfolio](https://albertobasalo.com/portfolio) to see companies and partners.
-- **Learn about AIDD:** open [AIDDbot](https://aiddbot.com/).
+- **Learn about AIDD:** open [AIDDlabs](https://aiddlabs.com/).
 
 ## Develop it
 
@@ -30,10 +30,10 @@
 
 ### Useful documents
 
-- [STATUS](STATUS.md): who does what now.
+- [STATUS](STATUS.md): who does what now, people and agents. If your name is in QUESTION, the work waits for you.
 - [AGENTS](AGENTS.md): the [product](AGENTS.md#product), the [technology](AGENTS.md#programming), and [how we make a change](AGENTS.md#process).
-- [DESIGN](DESIGN.md): the shared brand. Its source is the [identity repository](https://github.com/AlbertoBasalo/albertobasalo).
+- [DESIGN](DESIGN.md): the brand used by this site. Its source is the [identity repository](https://github.com/AlbertoBasalo/albertobasalo).
 
 ---
 
-Made by [Alberto Basalo](https://albertobasalo.com/) · [X](https://x.com/albertobasalo) · [LinkedIn](https://www.linkedin.com/in/albertobasalo/) · [GitHub](https://github.com/AlbertoBasalo) · [Repository](https://github.com/AlbertoBasalo/albertobasalo-com) · [AI Code Academy](https://aicode.academy/) · [AIDDbook](https://aiddlabs.github.io/AIDDbook/)
+Made by [Alberto Basalo](https://albertobasalo.com/) · [X](https://x.com/albertobasalo) · [LinkedIn](https://www.linkedin.com/in/albertobasalo/) · [GitHub](https://github.com/AlbertoBasalo) · [Repository](https://github.com/AlbertoBasalo/albertobasalo-com) · [AIDDbook](https://aiddlabs.github.io/AIDDbook/)
