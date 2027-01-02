@@ -1,6 +1,6 @@
 {
 	"name": "Alberto Basalo",
-	"short_name": "A_",
+	"short_name": "Ab_",
 	"description": "Consultoría y formación para desarrollar con IA",
 	"start_url": "/",
 	"display": "standalone",
@@ -8,7 +8,7 @@
 	"theme_color": "#2563EB",
 	"icons": [
 		{
-			"src": "https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets/favicon.svg",
+			"src": "/favicon.svg",
 			"sizes": "any",
 			"type": "image/svg+xml"
 		}
