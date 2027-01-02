@@ -36,4 +36,4 @@
 
 ---
 
-Made by [Alberto Basalo](https://albertobasalo.com/) · [X](https://x.com/albertobasalo) · [LinkedIn](https://www.linkedin.com/in/albertobasalo/) · [GitHub](https://github.com/AlbertoBasalo) · [Repository](https://github.com/AlbertoBasalo/albertobasalo-dev) · [AI Code Academy](https://aicode.academy/) · [AIDDbook](https://aiddlabs.github.io/AIDDbook/)
+Made by [Alberto Basalo](https://albertobasalo.com/) · [X](https://x.com/albertobasalo) · [LinkedIn](https://www.linkedin.com/in/albertobasalo/) · [GitHub](https://github.com/AlbertoBasalo) · [Repository](https://github.com/AlbertoBasalo/albertobasalo-com) · [AI Code Academy](https://aicode.academy/) · [AIDDbook](https://aiddlabs.github.io/AIDDbook/)
