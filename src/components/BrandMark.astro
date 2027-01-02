@@ -1,17 +1,6 @@
 ---
-const brandAssets =
-  "https://cdn.jsdelivr.net/gh/AlbertoBasalo/albertobasalo@master/brand/assets";
-
-async function loadMark(file: string) {
-  const response = await fetch(`${brandAssets}/${file}`);
-  if (!response.ok) {
-    throw new Error(`No se pudo cargar ${file} desde la marca publicada`);
-  }
-  return response.text();
-}
-
-const darkMark = await loadMark("a-mark-dark.svg");
-const lightMark = await loadMark("a-mark-light.svg");
+import darkMark from "../assets/brand/ab-mark-dark.svg?raw";
+import lightMark from "../assets/brand/ab-mark-light.svg?raw";
 ---
 
 <span class="ab-mark">
