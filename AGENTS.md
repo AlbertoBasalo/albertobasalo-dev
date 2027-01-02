@@ -23,7 +23,7 @@
 - **[Portfolio](docs/product/features/F0003.portfolio.feature):** visitors see Alberto's experience and training partners.
 - **[Site navigation](docs/product/features/F0004.navigation.feature):** visitors navigate the site, select a theme, and read legal pages.
 - **[Article publication](docs/product/features/F0005.articles.feature):** visitors browse and read blog articles at `/blog/`.
-- **[Academy training content](docs/product/features/F0006.academy-formacion.feature):** visitors find the remaining aicode.academy training messages inside `/formacion`.
+- **[Academy training content](docs/product/features/F0006.academy-formacion.feature):** visitors find the training messages moved from the former aicode.academy site inside `/formacion`.
 - **Out of scope:** course enrollment, payment, user accounts, and training delivery. The site gives information and links to the services.
 - **Planned:** see the [ROADMAP](ROADMAP.md). Do not implement plans without approval.
 
@@ -54,8 +54,10 @@
 - **Courses:** `CursoList.astro` groups courses and sorts them by order. `src/pages/cursos/[slug].astro` renders each course and its structured data.
 - **Articles:** `BlogList.astro` sorts articles by date. `src/pages/blog/[slug].astro` renders each article. Category pages filter by `herramientas` or `procedimientos`.
 - **Layout:** `src/layouts/` defines the common header, footer, theme, and metadata. `src/components/` holds reusable UI.
-- **Brand:** use [DESIGN.md](DESIGN.md) and the [identity source](https://github.com/AlbertoBasalo/albertobasalo). Change the source first when Alberto approves a brand change.
-- **Distribution:** Cloudflare Pages builds from Git with `bun install --frozen-lockfile && bun run build` and serves `dist/`.
+- **Brand:** use [DESIGN.md](DESIGN.md) and the [identity source](https://github.com/AlbertoBasalo/albertobasalo), in `brand/`. Change the source first when Alberto approves a brand change.
+- **Logo:** since 02/01/2027 the personal logo is `Ab_` (neutral A, blue b, green cursor). Its files are `src/assets/brand/ab-mark-dark.svg` and `ab-mark-light.svg`, copied from `brand/assets/mark/` of the identity repository.
+- **Distribution:** the Cloudflare Pages project `albertobasalo-dev` builds from Git with `bun install --frozen-lockfile && bun run build` and serves `dist/`. `dist/` is not committed.
+- **Branches:** `master` builds the preview. `production` is the live site, [albertobasalo.com](https://albertobasalo.com). `albertobasalo.dev` redirects with 301 to `albertobasalo.com` and keeps the path.
 - **Agent skills:** `.agents/skills/` contains earlier guidance. This file replaces the old initialize template. The current DESIGN takes precedence over the old visual skills.
 
 ### Requirements
